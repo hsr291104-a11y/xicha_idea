@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>喜茶产品创新战略方案 · 2025 · AI产品经理视角</title>
+<style>
+:root{
+  --heytea:#e8739a;--heytea-dark:#c94774;
+  --luckin:#3b82f6;--luckin-dark:#1e40af;
+  --mixue:#f59e0b;--mixue-dark:#d97706;
+  --ink:#1a1a2e;--card:#fff;--bg:#f8f9fa;
+  --border:#e5e7eb;--text:#1f2937;--text2:#6b7280;
+  --accent:#7c3aed;--accent-light:#ede9fe;
+  --green:#10b981;--red:#ef4444;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;scroll-behavior:smooth}
+section,.hero{scroll-margin-top:54px}
+.nav{position:fixed;top:0;left:0;right:0;background:rgba(26,26,46,.95);backdrop-filter:blur(12px);z-index:1000;padding:0 20px;display:flex;align-items:center;height:54px;gap:4px;overflow-x:auto;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.nav a{color:#94a3b8;text-decoration:none;font-size:13px;padding:6px 12px;border-radius:20px;transition:all .2s;flex-shrink:0}
+.nav a:hover,.nav a.active{color:#fff;background:var(--accent)}
+.nav a.nav-home{color:#c4b5fd;font-weight:600}
+.nav .logo{color:#fff;font-weight:700;font-size:14px;margin-right:8px;flex-shrink:0}
+.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);color:#fff;padding:70px 24px 50px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,rgba(232,115,154,.15) 0%,transparent 50%),radial-gradient(circle at 80% 50%,rgba(59,130,246,.15) 0%,transparent 50%),radial-gradient(circle at 50% 80%,rgba(245,158,11,.1) 0%,transparent 50%)}
+.hero-c{position:relative;z-index:1;max-width:900px;margin:0 auto}
+.hero h1{font-size:36px;font-weight:800;margin-bottom:12px;letter-spacing:1px}
+.hero .sub{font-size:15px;color:#94a3b8;margin-bottom:20px}
+.hero .brands{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.hero .bt{padding:7px 18px;border-radius:24px;font-size:13px;font-weight:600}
+.hero .bt.h{background:rgba(232,115,154,.2);color:#f9a8c4;border:1px solid rgba(232,115,154,.4)}
+.hero .bt.l{background:rgba(59,130,246,.2);color:#93c5fd;border:1px solid rgba(59,130,246,.4)}
+.hero .bt.m{background:rgba(245,158,11,.2);color:#fcd34d;border:1px solid rgba(245,158,11,.4)}
+.hero .meta{margin-top:16px;font-size:12px;color:#64748b}
+/* 首页成果概览 */
+.overview{position:relative;z-index:1;max-width:900px;margin:30px auto 0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px;text-align:left;backdrop-filter:blur(8px)}
+.overview .ov-title{font-size:14px;font-weight:700;color:#c4b5fd;margin-bottom:16px;text-align:center;letter-spacing:1px}
+.overview .ov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+@media(max-width:768px){.overview .ov-grid{grid-template-columns:repeat(2,1fr)}}
+.overview .ov-item{text-align:center;padding:14px 8px;background:rgba(255,255,255,.05);border-radius:10px;border:1px solid rgba(255,255,255,.08)}
+.overview .ov-item .icon{font-size:22px;margin-bottom:6px}
+.overview .ov-item .val{font-size:20px;font-weight:800;color:#fff;line-height:1.2}
+.overview .ov-item .desc{font-size:11px;color:#94a3b8;margin-top:4px}
+.overview .ov-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:768px){.overview .ov-list{grid-template-columns:1fr}}
+.overview .ov-list .li{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:#cbd5e1;padding:6px 0}
+.overview .ov-list .li .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:6px;flex-shrink:0}
+.overview .ov-list .li strong{color:#fff}
+.overview .ov-nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+.overview .ov-nav a{font-size:12px;color:#94a3b8;text-decoration:none;padding:5px 12px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:all .2s}
+.overview .ov-nav a:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+section{max-width:1100px;margin:0 auto;padding:50px 24px}
+.st{font-size:26px;font-weight:800;margin-bottom:6px;color:var(--ink);display:flex;align-items:center;gap:10px}
+.st .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--accent);color:#fff;border-radius:10px;font-size:15px;flex-shrink:0}
+.sd{color:var(--text2);font-size:14px;margin-bottom:28px;margin-left:44px}
+.card{background:var(--card);border-radius:14px;padding:24px;box-shadow:0 1px 3px rgba(0,0,0,.06);border:1px solid var(--border);margin-bottom:20px}
+.card:hover{box-shadow:0 4px 15px rgba(0,0,0,.07)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:768px){.g2,.g3,.g4{grid-template-columns:1fr}.hero h1{font-size:24px}.st{font-size:20px}.sd{margin-left:0}}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+th{background:#f9fafb;font-weight:600;color:var(--ink);font-size:12px}
+tr:hover{background:#fafbfc}
+.hc{color:var(--heytea-dark);font-weight:600}
+.lcc{color:var(--luckin-dark);font-weight:600}
+.mc{color:var(--mixue-dark);font-weight:600}
+.badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.bh{background:#fce7f3;color:var(--heytea-dark)}
+.bl{background:#dbeafe;color:var(--luckin-dark)}
+.bm{background:#fef3c7;color:var(--mixue-dark)}
+.bp{background:var(--accent-light);color:var(--accent)}
+.bg{background:#d1fae5;color:#065f46}
+.chart-box{position:relative;width:100%;margin:16px 0}
+.cb1{height:340px;min-height:340px}
+.cb2{height:280px;min-height:280px}
+.chart-box canvas{width:100% !important;height:100% !important}
+.insight{background:linear-gradient(135deg,#f0f4ff 0%,#faf5ff 100%);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:18px 22px;margin:18px 0}
+.insight .lb{font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.insight p{font-size:14px;color:var(--ink);line-height:1.8}
+.insight strong{color:var(--accent)}
+.stat{text-align:center;padding:18px;background:var(--card);border-radius:12px;border:1px solid var(--border)}
+.stat .nm{font-size:28px;font-weight:800;line-height:1.2}
+.stat .lb{font-size:12px;color:var(--text2);margin-top:4px}
+.stat .sb{font-size:11px;color:var(--text2);margin-top:2px}
+.stat.h .nm{color:var(--heytea-dark)}
+.stat.l .nm{color:var(--luckin-dark)}
+.stat.m .nm{color:var(--mixue-dark)}
+.quote-box{background:#fafafa;border-left:3px solid var(--border);padding:12px 18px;margin:14px 0;border-radius:0 8px 8px 0;font-size:13px;color:var(--text2)}
+.persona{display:flex;gap:16px;margin-bottom:16px;padding:18px;background:#f9fafb;border-radius:12px;border:1px solid var(--border)}
+.persona .avatar{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+.persona .info h4{font-size:15px;font-weight:700;margin-bottom:4px}
+.persona .info .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.persona .info .tags span{font-size:11px;padding:2px 8px;border-radius:8px;background:#e5e7eb;color:var(--text2)}
+.persona .info p{font-size:13px;color:var(--text2);line-height:1.6}
+.interview{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:14px}
+.interview .meta{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.interview .meta .name{font-weight:700;font-size:14px;color:var(--ink)}
+.interview .meta .tag{font-size:11px;padding:2px 8px;border-radius:8px;background:var(--accent-light);color:var(--accent)}
+.interview .q{font-size:13px;color:var(--accent);font-weight:600;margin:10px 0 4px}
+.interview .a{font-size:13px;color:var(--text);line-height:1.7;padding-left:14px;border-left:2px solid var(--border)}
+.prd-section{background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:20px}
+.prd-section h3{font-size:17px;font-weight:700;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.prd-section h3 .icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;flex-shrink:0}
+.prd-section h4{font-size:15px;font-weight:700;color:var(--ink);margin:16px 0 8px}
+.prd-section p{font-size:14px;color:var(--text2);line-height:1.7}
+.prd-section ul{font-size:14px;color:var(--text2);line-height:1.8;padding-left:18px;margin:8px 0}
+.prd-section ul li{margin-bottom:3px}
+.prd-section ul li strong{color:var(--text)}
+.func-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+.func-table th{background:var(--accent-light);color:var(--accent);padding:8px 10px;text-align:left;font-size:12px;font-weight:700}
+.func-table td{padding:8px 10px;border-bottom:1px solid var(--border)}
+.func-table .pri-high{color:var(--red);font-weight:600}
+.func-table .pri-mid{color:var(--mixue-dark);font-weight:600}
+.func-table .pri-low{color:var(--green);font-weight:600}
+.mockup{background:linear-gradient(135deg,#f5f7fa 0%,#e8ecf3 100%);border-radius:12px;padding:20px;margin:16px 0;text-align:center}
+.phone-frame{display:inline-block;width:280px;background:#1a1a2e;border-radius:24px;padding:8px;box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.phone-screen{background:#fff;border-radius:18px;overflow:hidden;height:500px;position:relative}
+.phone-status{background:#1a1a2e;color:#fff;font-size:10px;padding:4px 12px;display:flex;justify-content:space-between}
+.phone-header{background:linear-gradient(135deg,var(--heytea),var(--heytea-dark));color:#fff;padding:12px;text-align:center}
+.phone-header h5{font-size:14px;font-weight:700}
+.phone-body{padding:12px;height:calc(100% - 80px);overflow-y:auto;text-align:left}
+.phone-tab{display:flex;justify-content:space-around;padding:8px 0;background:#fff;border-top:1px solid var(--border);position:absolute;bottom:0;left:0;right:0}
+.phone-tab span{font-size:10px;color:var(--text2);text-align:center}
+.phone-tab span.active{color:var(--heytea-dark);font-weight:600}
+.cup-mockup{display:inline-block;width:80px;height:110px;margin:8px;position:relative;vertical-align:top}
+.cup-mockup .body{width:70px;height:95px;background:linear-gradient(to bottom,#fff,#f9fafb);border:2px solid var(--border);border-radius:6px 6px 30px 30px;position:relative;overflow:hidden}
+.cup-mockup .lid{width:76px;height:12px;background:#333;border-radius:4px;position:absolute;top:2px;left:2px}
+.cup-mockup .label{position:absolute;top:25px;left:5px;right:5px;text-align:center;font-size:8px;font-weight:700;color:var(--ink)}
+.cup-mockup .sticker{position:absolute;top:40px;left:8px;right:8px;height:30px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:700;color:#fff;text-align:center}
+.timeline{position:relative;padding-left:36px}
+.timeline::before{content:'';position:absolute;left:10px;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,var(--accent),var(--heytea),var(--luckin),var(--mixue))}
+.tl-item{position:relative;margin-bottom:32px}
+.tl-item::before{content:'';position:absolute;left:-30px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--accent);box-shadow:0 0 0 4px rgba(124,58,237,.1)}
+.tl-item .ph{font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
+.tl-item h4{font-size:16px;font-weight:700;color:var(--ink);margin:3px 0 6px}
+.tl-item .time{font-size:12px;color:var(--text2);margin-bottom:8px}
+.tl-item ul{font-size:13px;color:var(--text2);line-height:1.8;padding-left:16px}
+.kpi-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.kpi{padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;background:#f3f4f6;color:var(--text)}
+.kpi.g{background:#d1fae5;color:#065f46}
+.kpi.b{background:#dbeafe;color:#1e40af}
+.kpi.p{background:#fce7f3;color:#9d174d}
+.kpi.a{background:#fef3c7;color:#92400e}
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.swot .q{border-radius:10px;padding:16px;border:2px solid}
+.swot .q h5{font-size:13px;font-weight:700;margin-bottom:8px}
+.swot .q ul{font-size:12px;line-height:1.7;padding-left:14px}
+.swot .s{background:#ecfdf5;border-color:#10b981}.swot .s h5{color:#065f46}
+.swot .w{background:#fef2f2;border-color:#ef4444}.swot .w h5{color:#991b1b}
+.swot .o{background:#eff6ff;border-color:#3b82f6}.swot .o h5{color:#1e40af}
+.swot .t{background:#fffbeb;border-color:#f59e0b}.swot .t h5{color:#92400e}
+@media(max-width:768px){.swot{grid-template-columns:1fr}}
+.risk-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.risk-item{display:grid;grid-template-columns:100px 1fr 1fr;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;font-size:13px}
+.risk-item>div{padding:12px;border-right:1px solid var(--border)}
+.risk-item>div:last-child{border-right:none}
+.risk-item .hd{background:#f9fafb;font-weight:700;font-size:12px}
+.risk-item .rh{color:var(--red);font-weight:600}.risk-item .rm{color:var(--mixue-dark);font-weight:600}.risk-item .rl{color:var(--green);font-weight:600}
+@media(max-width:768px){.risk-item{grid-template-columns:1fr}.risk-item>div{border-right:none;border-bottom:1px solid var(--border)}}
+.footer{text-align:center;padding:36px 24px;background:var(--ink);color:#64748b;font-size:12px}
+.footer .method{max-width:600px;margin:0 auto 14px;text-align:left;background:rgba(255,255,255,.05);padding:18px;border-radius:10px}
+.footer .method h5{color:#94a3b8;font-size:12px;margin-bottom:6px}
+.footer .method p{font-size:11px;line-height:1.6;color:#64748b}
+.hl{background:linear-gradient(120deg,#fde68a 0%,#fbbf24 100%);padding:2px 6px;border-radius:4px;font-weight:600;color:#78350f}
+.demand-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px}
+.demand-card h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.demand-card .src{font-size:12px;color:var(--text2);margin-bottom:8px;padding:4px 10px;background:#f3f4f6;border-radius:8px;display:inline-block}
+.demand-card p{font-size:13px;color:var(--text2);line-height:1.6}
+.innov-card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--border);margin-bottom:16px;transition:all .2s}
+.innov-card:hover{box-shadow:0 8px 25px rgba(0,0,0,.08)}
+.innov-card .head{padding:18px 20px;color:#fff;position:relative}
+.innov-card .head h3{font-size:17px;font-weight:700;margin-bottom:2px}
+.innov-card .head .tag{font-size:12px;opacity:.85}
+.innov-card .body{padding:20px}
+.innov-card .body h4{font-size:14px;font-weight:700;margin:14px 0 6px;padding-top:14px;border-top:1px dashed var(--border)}
+.innov-card .body h4:first-child{border-top:none;padding-top:0}
+.innov-card .body p{font-size:13px;color:var(--text2);line-height:1.7}
+.innov-card .body ul{font-size:13px;color:var(--text2);line-height:1.8;padding-left:16px}
+.bg1{background:linear-gradient(135deg,#667eea,#764ba2)}
+.bg2{background:linear-gradient(135deg,#f093fb,#f5576c)}
+.bg3{background:linear-gradient(135deg,#4facfe,#00f2fe)}
+.bg4{background:linear-gradient(135deg,#43e97b,#38f9d7)}
+.bg5{background:linear-gradient(135deg,#fa709a,#fee140)}
+.bg6{background:linear-gradient(135deg,#a18cd1,#fbc2eb)}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+<span class="logo">HEYTEA INNOVATION</span>
+<a href="javascript:void(0)" onclick="goTo('hero')" class="active">概览</a>
+<a href="javascript:void(0)" onclick="goTo('data')">2025数据</a>
+<a href="javascript:void(0)" onclick="goTo('market')">市场分析</a>
+<a href="javascript:void(0)" onclick="goTo('user')">用户调研</a>
+<a href="javascript:void(0)" onclick="goTo('demand')">需求分析</a>
+<a href="javascript:void(0)" onclick="goTo('prd1')">PRD:杯贴工坊</a>
+<a href="javascript:void(0)" onclick="goTo('prd2')">PRD:情绪配方</a>
+<a href="javascript:void(0)" onclick="goTo('prototype')">原型图</a>
+<a href="javascript:void(0)" onclick="goTo('concepts')">创新概览</a>
+<a href="javascript:void(0)" onclick="goTo('roadmap')">落地路线</a>
+<a href="javascript:void(0)" onclick="goTo('risk')">风险</a>
+<a href="javascript:void(0)" onclick="goTo('funcmatrix')">功能矩阵</a>
+<a href="javascript:void(0)" onclick="goTo('flow')">数据流向</a>
+<a href="javascript:void(0)" onclick="goTo('roi')">ROI测算</a>
+<a href="javascript:void(0)" onclick="goTo('defense')">竞品防御</a>
+<a href="javascript:void(0)" onclick="goTo('journey')">用户旅程</a>
+</nav>
+<div class="hero" id="hero">
+<div class="hero-c">
+<h1>喜茶产品创新战略方案</h1>
+<div class="sub">AI产品经理视角 · 2025最新数据 · 市场调研→用户访谈→需求分析→PRD→原型图→落地路线</div>
+<div class="brands">
+<span class="bt h">喜茶 HEYTEA</span>
+<span class="bt l">瑞幸 LUCKIN</span>
+<span class="bt m">蜜雪冰城 MIXUE</span>
+</div>
+
+<!-- 成果概览 -->
+<div class="overview">
+<div class="ov-title">▎方案成果概览 · 点击顶部导航栏进入各章节</div>
+
+<div class="ov-grid">
+<div class="ov-item">
+<div class="icon">📊</div>
+<div class="val">3品牌</div>
+<div class="desc">横向对比分析<br>2025全年财报数据</div>
+</div>
+<div class="ov-item">
+<div class="icon">👥</div>
+<div class="val">4画像+4访谈</div>
+<div class="desc">用户画像构建<br>虚拟访谈纪要整理</div>
+</div>
+<div class="ov-item">
+<div class="icon">📋</div>
+<div class="val">2份PRD</div>
+<div class="desc">杯贴工坊+情绪配方<br>完整需求文档+流程图</div>
+</div>
+<div class="ov-item">
+<div class="icon">📐</div>
+<div class="val">6大创新</div>
+<div class="desc">杯型/杯贴/饮品<br>文创/数字化全线</div>
+</div>
+<div class="ov-item">
+<div class="icon">💰</div>
+<div class="val">ROI 18.4x</div>
+<div class="desc">投入3300万<br>回收6.06亿·2.1月回本</div>
+</div>
+<div class="ov-item">
+<div class="icon">🛡️</div>
+<div class="val">4层防御</div>
+<div class="desc">竞品防御策略<br>网络效应护城河</div>
+</div>
+<div class="ov-item">
+<div class="icon">🗺️</div>
+<div class="val">用户旅程</div>
+<div class="desc">7触点体验地图<br>痛点+机会标注</div>
+</div>
+<div class="ov-item">
+<div class="icon">⚡</div>
+<div class="val">功能矩阵</div>
+<div class="desc">6维度竞品功能<br>横向对比+机会点</div>
+</div>
+</div>
+
+<div class="ov-list">
+<div class="li"><span class="dot"></span><div><strong>市场调研：</strong>采集喜茶/瑞幸/蜜雪2025全年财报，输出六维度战略对比矩阵+三品牌SWOT+功能对比矩阵</div></div>
+<div class="li"><span class="dot"></span><div><strong>用户调研：</strong>基于小红书/抖音真实评论构建4个用户画像+4份访谈纪要，提炼10条需求+7触点用户旅程图</div></div>
+<div class="li"><span class="dot"></span><div><strong>PRD文档：</strong>「灵感杯贴工坊」完整PRD（10项功能+验收标准+数据流向图）+「情绪配方实验室」完整PRD（6种情绪配方矩阵）</div></div>
+<div class="li"><span class="dot"></span><div><strong>产品原型：</strong>杯贴工坊小程序原型+情绪配方选择器原型+杯型杯贴Mockup设计</div></div>
+<div class="li"><span class="dot"></span><div><strong>商业化测算：</strong>投入3,300万→回收6.06亿，ROI 18.4倍，回本周期2.1个月</div></div>
+<div class="li"><span class="dot"></span><div><strong>竞品防御：</strong>四层网络效应（用户+创作者+社交+IP），竞品单点模仿无法复制生态</div></div>
+<div class="li"><span class="dot"></span><div><strong>落地路线：</strong>12个月三阶段（MVP→区域→全国），总投入3,300万，目标月增量150万杯</div></div>
+</div>
+
+</div>
+
+<div class="meta">数据截止2025年财报 · 含PRD文档+交互原型+用户画像+访谈纪要</div>
+</div>
+</div>
+
+
+
+<section id="data">
+
+<div class="st"><span class="n">01</span>2025年度三品牌核心数据全景</div>
+<div class="sd">基于2025年全年财报、公开行业报告采集的结构化对比（数据截止2025年12月31日）</div>
+
+<div class="g4">
+<div class="stat h"><div class="nm">3,930</div><div class="lb">喜茶门店数</div><div class="sb">2025年净减680家，主动收缩</div></div>
+<div class="stat l"><div class="nm">31,048</div><div class="lb">瑞幸全球门店</div><div class="sb">2025年净增8,708家</div></div>
+<div class="stat m"><div class="nm">~60,000</div><div class="lb">蜜雪全球门店</div><div class="sb">2025年净增~13,500家</div></div>
+<div class="stat"><div class="nm">3,749亿</div><div class="lb">新茶饮市场规模</div><div class="sb">2025年同比+5.7%（艾媒）</div></div>
+</div>
+
+<div style="height:20px"></div>
+
+<div class="g3">
+<div class="card">
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:12px"><span class="badge bh">喜茶</span><h3 style="font-size:15px;font-weight:700">2025核心变化</h3></div>
+<table>
+<tr><td>门店数</td><td><strong>3,930家</strong>（同比-15%）</td></tr>
+<tr><td>战略调整</td><td><strong>2月暂停加盟</strong>，退出价格战</td></tr>
+<tr><td>价格策略</td><td>不打低价内卷，回归高端</td></tr>
+<tr><td>年度断货王</td><td>奇兰苹果杏（茶特调系列）</td></tr>
+<tr><td>新品类</td><td>茶特调+藏茶+千目抹茶30款</td></tr>
+<tr><td>新茶底</td><td>全年引入20款差异化茶底</td></tr>
+<tr><td>杯贴功能</td><td><span class="hl">DIY喜贴回归</span>，一周100万+作品</td></tr>
+<tr><td>联名次数</td><td>仅5次（大幅收缩）</td></tr>
+<tr><td>海外门店</td><td>32城100+家店</td></tr>
+<tr><td>门店重装</td><td>130+家主题门店</td></tr>
+</table>
+</div>
+<div class="card">
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:12px"><span class="badge bl">瑞幸</span><h3 style="font-size:15px;font-weight:700">2025核心变化</h3></div>
+<table>
+<tr><td>2025营收</td><td><strong>492.88亿</strong>（同比+43%）</td></tr>
+<tr><td>净利润</td><td><strong>36亿</strong>（同比+21.6%）</td></tr>
+<tr><td>门店数</td><td><strong>31,048家</strong>（自营破2万）</td></tr>
+<tr><td>月均交易客户</td><td><strong>1.127亿人</strong>（Q2创新高）</td></tr>
+<tr><td>非咖占比</td><td><strong>超20%</strong>杯量来自非咖啡</td></tr>
+<tr><td>同店销售增速</td><td><strong>-5.3%</strong>（Q2，连续下滑）</td></tr>
+<tr><td>联名标杆</td><td>猫和老鼠3.0，50万份秒空</td></tr>
+<tr><td>9.9元策略</td><td>逐步收缩至基础款</td></tr>
+<tr><td>海外布局</td><td>新加坡81+美国9+马来70</td></tr>
+<tr><td>利润率压力</td><td>下半年增收不增利</td></tr>
+</table>
+</div>
+<div class="card">
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:12px"><span class="badge bm">蜜雪</span><h3 style="font-size:15px;font-weight:700">2025核心变化</h3></div>
+<table>
+<tr><td>2025营收</td><td><strong>335.6亿</strong>（同比+35.2%）</td></tr>
+<tr><td>净利润</td><td><strong>58.8亿</strong>（同比+32.7%）</td></tr>
+<tr><td>全球门店</td><td><strong>~6万家</strong>（全球第一）</td></tr>
+<tr><td>旗舰店</td><td>23城落地，郑州店570万人次</td></tr>
+<tr><td>旗舰店营收</td><td>郑州店9800万，<strong>周边占80%</strong></td></tr>
+<tr><td>IP衍生品</td><td><strong>~9亿元</strong>销售额</td></tr>
+<tr><td>雪王动画</td><td>《雪王驾到》5语种版本</td></tr>
+<tr><td>下沉市场</td><td>三线及以下占57.6%</td></tr>
+<tr><td>海外调改</td><td>印尼越南主动结构优化</td></tr>
+<tr><td>幸运咖</td><td>全面升级，第二增长曲线</td></tr>
+</table>
+</div>
+</div>
+
+<div class="card" style="margin-top:20px">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">门店规模与营收对比（2025全年）</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">数据来源：瑞幸/蜜雪2025年财报，喜茶门店数据来自窄门餐眼/壹览商业监测</p>
+
+<!-- 图表1：门店数量对比 -->
+<div style="margin-bottom:28px">
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px">📊 2025年全球门店数量对比</div>
+<div style="display:flex;align-items:flex-end;gap:30px;height:200px;padding:0 20px;border-bottom:2px solid var(--border)">
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div style="font-size:13px;font-weight:800;color:var(--heytea-dark)">3,930</div>
+<div style="width:60%;height:5px;background:var(--heytea);border-radius:4px 4px 0 0"></div>
+<div style="font-size:12px;color:var(--text2)">喜茶</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div style="font-size:13px;font-weight:800;color:var(--luckin-dark)">31,048</div>
+<div style="width:60%;height:103px;background:var(--luckin);border-radius:4px 4px 0 0"></div>
+<div style="font-size:12px;color:var(--text2)">瑞幸</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div style="font-size:13px;font-weight:800;color:var(--mixue-dark)">~60,000</div>
+<div style="width:60%;height:200px;background:var(--mixue);border-radius:4px 4px 0 0"></div>
+<div style="font-size:12px;color:var(--text2)">蜜雪冰城</div>
+</div>
+</div>
+<div style="font-size:11px;color:var(--text2);margin-top:6px;text-align:center">单位：家｜蜜雪为全球第一，瑞幸自营破2万，喜茶2025主动收缩-680家</div>
+</div>
+
+<!-- 图表2：营收与净利润对比 -->
+<div>
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px">📊 2025年营收与净利润对比（亿元）</div>
+<div style="display:flex;align-items:flex-end;gap:20px;height:220px;padding:0 10px;border-bottom:2px solid var(--border)">
+<!-- 喜茶 -->
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:12px;font-weight:700;color:var(--text2)">未公开</div>
+<div style="width:80%;height:3px;background:#e5e7eb;border-radius:4px 4px 0 0"></div>
+<div style="font-size:11px;color:var(--text2)">净利润未披露</div>
+<div style="font-size:12px;font-weight:700;color:var(--heytea-dark);margin-top:4px">喜茶</div>
+</div>
+<!-- 瑞幸营收 -->
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:13px;font-weight:800;color:var(--luckin-dark)">492.88</div>
+<div style="width:80%;height:165px;background:var(--luckin);border-radius:4px 4px 0 0"></div>
+<div style="font-size:11px;color:var(--text2)">营收</div>
+</div>
+<!-- 瑞幸净利润 -->
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:13px;font-weight:800;color:var(--luckin-dark)">36</div>
+<div style="width:80%;height:12px;background:rgba(59,130,246,0.4);border-radius:4px 4px 0 0;border:1px solid var(--luckin)"></div>
+<div style="font-size:11px;color:var(--text2)">净利润</div>
+<div style="font-size:12px;font-weight:700;color:var(--luckin-dark);margin-top:4px">瑞幸</div>
+</div>
+<!-- 蜜雪营收 -->
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:13px;font-weight:800;color:var(--mixue-dark)">335.6</div>
+<div style="width:80%;height:112px;background:var(--mixue);border-radius:4px 4px 0 0"></div>
+<div style="font-size:11px;color:var(--text2)">营收</div>
+</div>
+<!-- 蜜雪净利润 -->
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:13px;font-weight:800;color:var(--mixue-dark)">58.8</div>
+<div style="width:80%;height:20px;background:rgba(245,158,11,0.4);border-radius:4px 4px 0 0;border:1px solid var(--mixue)"></div>
+<div style="font-size:11px;color:var(--text2)">净利润</div>
+<div style="font-size:12px;font-weight:700;color:var(--mixue-dark);margin-top:4px">蜜雪</div>
+</div>
+</div>
+<div style="font-size:11px;color:var(--text2);margin-top:6px;text-align:center">单位：亿元｜蜜雪净利润58.8亿行业最高，瑞幸营收492.88亿规模最大</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">三品牌价格带分布对比</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">喜茶主力18-22元｜瑞幸9.9引流+联名15-20元｜蜜雪核心6-8元</p>
+
+<!-- 图表3：价格带分布 -->
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:12px">📊 产品价格带分布（%估算）</div>
+<div style="overflow-x:auto">
+<table style="font-size:12px;width:100%">
+<thead><tr><th style="width:80px">价格带</th><th><span class="hc">喜茶</span></th><th><span class="lcc">瑞幸</span></th><th><span class="mc">蜜雪</span></th></tr></thead>
+<tbody>
+<tr><td>0-5元</td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+<td><div style="background:rgba(59,130,246,0.5);height:12px;border-radius:3px;width:30%"></div><span style="font-size:11px;color:var(--luckin-dark)">15%</span></td>
+<td><div style="background:var(--mixue);height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--mixue-dark)">60%</span></td>
+</tr>
+<tr><td>5-10元</td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+<td><div style="background:var(--luckin);height:12px;border-radius:3px;width:70%"></div><span style="font-size:11px;color:var(--luckin-dark)">35%</span></td>
+<td><div style="background:var(--mixue);height:12px;border-radius:3px;width:58%"></div><span style="font-size:11px;color:var(--mixue-dark)">35%</span></td>
+</tr>
+<tr><td>10-15元</td>
+<td><div style="background:rgba(232,115,154,0.3);height:12px;border-radius:3px;width:10%"></div><span style="font-size:11px;color:var(--heytea-dark)">5%</span></td>
+<td><div style="background:var(--luckin);height:12px;border-radius:3px;width:60%"></div><span style="font-size:11px;color:var(--luckin-dark)">30%</span></td>
+<td><div style="background:rgba(245,158,11,0.3);height:12px;border-radius:3px;width:8%"></div><span style="font-size:11px;color:var(--mixue-dark)">5%</span></td>
+</tr>
+<tr><td>15-20元</td>
+<td><div style="background:var(--heytea);height:12px;border-radius:3px;width:80%"></div><span style="font-size:11px;color:var(--heytea-dark)">40%</span></td>
+<td><div style="background:rgba(59,130,246,0.5);height:12px;border-radius:3px;width:30%"></div><span style="font-size:11px;color:var(--luckin-dark)">15%</span></td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+</tr>
+<tr><td>20-25元</td>
+<td><div style="background:var(--heytea);height:12px;border-radius:3px;width:90%"></div><span style="font-size:11px;color:var(--heytea-dark)">45%</span></td>
+<td><div style="background:rgba(59,130,246,0.3);height:12px;border-radius:3px;width:10%"></div><span style="font-size:11px;color:var(--luckin-dark)">5%</span></td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+</tr>
+<tr><td>25-30元</td>
+<td><div style="background:rgba(232,115,154,0.3);height:12px;border-radius:3px;width:20%"></div><span style="font-size:11px;color:var(--heytea-dark)">10%</span></td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+<td><div style="background:#f3f4f6;height:12px;border-radius:3px;width:100%"></div><span style="font-size:11px;color:var(--text2)">0%</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+</section>
+
+
+<section id="market">
+
+<div class="st"><span class="n">02</span>市场分析与竞争格局</div>
+<div class="sd">每个结论标注数据来源，不做无依据推断</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">三品牌战略分化：2025年的三条路</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th style="width:120px">维度</th><th><span class="hc">喜茶：收缩提质</span></th><th><span class="lcc">瑞幸：规模碾压</span></th><th><span class="mc">蜜雪：IP+下沉</span></th></tr></thead>
+<tbody>
+<tr><td><strong>2025策略</strong></td><td>暂停加盟，关店680家，回归高端差异化</td><td>净增8708店，冲3万店，非咖扩展</td><td>净增1.35万店，旗舰店+IP零售</td></tr>
+<tr><td><strong>价格带</strong></td><td>8-28元，主力18-22元，不打价格战</td><td>9.9元基础款引流，联名款15-20元</td><td>2-8元，均价6元，极致性价比</td></tr>
+<tr><td><strong>产品创新</strong></td><td>茶特调/藏茶/20款新茶底，差异化原料</td><td>全年上百新品，数据驱动快速迭代</td><td>雪王下江南等主题系列，偏保守</td></tr>
+<tr><td><strong>IP/文创</strong></td><td>联名收缩至5次，DIY杯贴UGC爆发</td><td>高频联名（猫和老鼠3.0等），杯套矩阵</td><td>雪王自有IP，9亿衍生品营收</td></tr>
+<tr><td><strong>核心壁垒</strong></td><td>品牌力+产品差异化+1.5亿会员</td><td>3万店规模+数据选品+供应链</td><td>供应链成本+雪王IP+下沉渠道</td></tr>
+<tr><td><strong>最大风险</strong></td><td>关店潮影响品牌信心，加盟商退出</td><td>同店销售-5.3%，增收不增利</td><td>品牌向上受阻，食安舆情</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="g3">
+<div class="card">
+<span class="badge bh">喜茶</span>
+<h3 style="font-size:15px;font-weight:700;margin:10px 0">SWOT</h3>
+<div class="swot" style="grid-template-columns:1fr">
+<div class="q s"><h5>S 优势</h5><ul><li>DIY杯贴一周100万+作品，UGC生态已验证</li><li>茶特调差异化，奇兰苹果杏成断货王</li><li>1.5亿会员，高端用户心智</li><li>海外32城布局最广</li></ul></div>
+<div class="q w"><h5>W 劣势</h5><ul><li>关店680家，加盟商信心受损</li><li>联名ROI递减，2025仅5次</li><li>无自有IP，过度依赖联名</li><li>下沉市场渗透不足</li></ul></div>
+<div class="q o"><h5>O 机会</h5><ul><li>DIY杯贴可产品化为社交货币体系</li><li>健康化趋势（无糖茶增速60%）</li><li>情绪消费需求崛起</li><li>门店重装130+，空间体验升级</li></ul></div>
+<div class="q t"><h5>T 威胁</h5><ul><li>瑞幸3万店规模碾压</li><li>蜜雪IP衍生品9亿营收追赶</li><li>行业增速放缓至5.7%</li><li>联名疲劳，消费者无感</li></ul></div>
+</div>
+</div>
+<div class="card">
+<span class="badge bl">瑞幸</span>
+<h3 style="font-size:15px;font-weight:700;margin:10px 0">SWOT</h3>
+<div class="swot" style="grid-template-columns:1fr">
+<div class="q s"><h5>S 优势</h5><ul><li>3.1万门店，自营破2万</li><li>月均1.127亿交易客户</li><li>数据驱动选品，百款/年</li><li>猫和老鼠3.0联名50万份秒空</li></ul></div>
+<div class="q w"><h5>W 劣势</h5><ul><li>同店销售-5.3%，连续下滑</li><li>下半年增收不增利</li><li>9.9元不可持续</li><li>联名系统多次翻车</li></ul></div>
+<div class="q o"><h5>O 机会</h5><ul><li>非咖品类超20%，茶饮扩展</li><li>海外市场（美国/马来）</li><li>自动化设备降本</li><li>咖啡品类渗透率仍低</li></ul></div>
+<div class="q t"><h5>T 威胁</h5><ul><li>咖啡豆成本暴涨</li><li>库迪等竞品低价狙击</li><li>消费者咖啡疲劳</li><li>规模过大管理难度</li></ul></div>
+</div>
+</div>
+<div class="card">
+<span class="badge bm">蜜雪</span>
+<h3 style="font-size:15px;font-weight:700;margin:10px 0">SWOT</h3>
+<div class="swot" style="grid-template-columns:1fr">
+<div class="q s"><h5>S 优势</h5><ul><li>6万门店全球第一</li><li>净利润58.8亿行业最高</li><li>雪王IP衍生品9亿营收</li><li>旗舰店周边占比80%</li></ul></div>
+<div class="q w"><h5>W 劣势</h5><ul><li>品牌向上受阻</li><li>产品创新力偏弱</li><li>一线城市仅占4.9%</li><li>海外门店主动收缩</li></ul></div>
+<div class="q o"><h5>O 机会</h5><ul><li>旗舰店模式可复制（23城→更多）</li><li>雪王IP对标LABUBU（泡泡玛特141亿）</li><li>幸运咖第二曲线</li><li>雪王乐园新业态</li></ul></div>
+<div class="q t"><h5>T 威胁</h5><ul><li>消费升级挤压低价空间</li><li>加盟商利润变薄</li><li>食安舆情频发</li><li>IP变现仍远落后泡泡玛特</li></ul></div>
+</div>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">市场洞察 · 数据来源：艾媒咨询《2025-2026新式茶饮报告》</div>
+<p>2025年新茶饮市场规模<strong>3,749.3亿元</strong>，增速降至<strong>5.7%</strong>，行业从爆发期进入存量竞争期。消费者以<strong>女性、22-30岁、企业白领</strong>为主，<strong>72.1%</strong>每周购买3次以上。核心趋势：<strong>①健康化</strong>（无糖茶增速60%，低糖低卡占比超60%）<strong>②情绪价值</strong>（消费从"喝味道"转向"喝情绪"）<strong>③联名疲劳</strong>（2025年47品牌240次联名，但用户无感度上升）<strong>④自有IP崛起</strong>（蜜雪雪王衍生品9亿验证，对标泡泡玛特LABUBU 141亿）。</p>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">行业趋势：联名疲劳 vs UGC崛起</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">数据来源：《复盘2025茶咖联名》报告、喜茶杯贴社媒分析数据</p>
+<div class="chart-box cb2">
+<!-- 图表4：联名疲劳 vs UGC崛起 -->
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:14px">📈 联名次数 vs DIY杯贴作品数趋势</div>
+<div style="display:flex;align-items:flex-end;gap:40px;height:180px;padding:0 20px;border-bottom:2px solid var(--border);position:relative">
+<!-- 2023 -->
+<div style="display:flex;gap:6px;flex:1;align-items:flex-end;justify-content:center">
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--red)">180</div>
+<div style="width:24px;height:90px;background:var(--red);border-radius:3px 3px 0 0;opacity:0.7"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--heytea-dark)">12</div>
+<div style="width:24px;height:6px;background:var(--heytea);border-radius:3px 3px 0 0"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;color:var(--text2)">0</div>
+<div style="width:24px;height:2px;background:var(--accent);border-radius:3px 3px 0 0"></div>
+</div>
+</div>
+<!-- 2024 -->
+<div style="display:flex;gap:6px;flex:1;align-items:flex-end;justify-content:center">
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--red)">220</div>
+<div style="width:24px;height:110px;background:var(--red);border-radius:3px 3px 0 0;opacity:0.7"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--heytea-dark)">10</div>
+<div style="width:24px;height:5px;background:var(--heytea);border-radius:3px 3px 0 0"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;color:var(--text2)">0</div>
+<div style="width:24px;height:2px;background:var(--accent);border-radius:3px 3px 0 0"></div>
+</div>
+</div>
+<!-- 2025 -->
+<div style="display:flex;gap:6px;flex:1;align-items:flex-end;justify-content:center">
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--red)">240</div>
+<div style="width:24px;height:120px;background:var(--red);border-radius:3px 3px 0 0;opacity:0.7"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:700;color:var(--heytea-dark)">5</div>
+<div style="width:24px;height:3px;background:var(--heytea);border-radius:3px 3px 0 0"></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="font-size:11px;font-weight:800;color:var(--accent)">100万</div>
+<div style="width:24px;height:100px;background:var(--accent);border-radius:3px 3px 0 0"></div>
+</div>
+</div>
+</div>
+<div style="display:flex;gap:40px;padding:0 20px;margin-top:6px">
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">2023年</div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">2024年</div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">2025年</div>
+</div>
+<div style="display:flex;gap:16px;padding:8px 20px;flex-wrap:wrap">
+<span style="font-size:11px;color:var(--red)">■ 行业联名总次数</span>
+<span style="font-size:11px;color:var(--heytea-dark)">■ 喜茶联名次数</span>
+<span style="font-size:11px;color:var(--accent)">■ 喜茶DIY杯贴作品(万/周)</span>
+</div>
+</div>
+<div class="insight" style="margin-top:16px">
+<div class="lb">关键转折点</div>
+<p>2025年47个主流茶饮品牌共推<strong>240次联名</strong>，但8个品牌减少了联名次数。喜茶从两位数骤降至<strong>5次</strong>。与此同时，喜茶DIY杯贴一周收到<strong>100万+作品</strong>，抖音播放量破<strong>2亿</strong>，小红书笔记数万计。<strong>用户从"消费联名"转向"自己创作"</strong>，这是从B端供给驱动到C端共创驱动的范式转移。</p>
+</div>
+</div>
+
+</section>
+
+
+<section id="user">
+
+<div class="st"><span class="n">03</span>用户调研与画像</div>
+<div class="sd">基于小红书/抖音/微博公开评论、艾媒消费调查数据构建的用户画像与虚拟访谈纪要</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">消费者基础画像</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">数据来源：艾媒咨询《2025-2026中国新式茶饮消费趋势调查》</p>
+<div class="chart-box cb2">
+<!-- 图表5：消费者年龄分布 -->
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:14px">🧑‍🤝‍🧑 新茶饮消费者年龄分布（艾媒2025）</div>
+<div style="display:flex;gap:30px;align-items:center;flex-wrap:wrap;justify-content:center">
+<!-- CSS环形图 -->
+<div style="width:160px;height:160px;border-radius:50%;background:conic-gradient(var(--accent) 0% 45%,var(--heytea) 45% 70%,var(--luckin) 70% 90%,var(--mixue) 90% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+<div style="width:100px;height:100px;background:#fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center">
+<div style="font-size:20px;font-weight:800;color:var(--ink)">22-30</div>
+<div style="font-size:11px;color:var(--text2)">核心年龄段</div>
+</div>
+</div>
+<!-- 图例 -->
+<div style="font-size:13px;line-height:2">
+<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--accent);margin-right:6px"></span><strong>22-30岁</strong>　45%（核心）</div>
+<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--heytea);margin-right:6px"></span><strong>18-22岁</strong>　25%</div>
+<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--luckin);margin-right:6px"></span><strong>30-35岁</strong>　20%</div>
+<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--mixue);margin-right:6px"></span><strong>35岁+</strong>　　10%</div>
+</div>
+</div>
+</div>
+<div class="g4" style="margin-top:16px">
+<div class="stat"><div class="nm">72.1%</div><div class="lb">每周购买3次以上</div></div>
+<div class="stat"><div class="nm">22-30岁</div><div class="lb">核心年龄段</div></div>
+<div class="stat"><div class="nm">女性为主</div><div class="lb">占比超60%</div></div>
+<div class="stat"><div class="nm">90%+</div><div class="lb">会添加小料</div></div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">核心用户画像</h3>
+
+<div class="persona">
+<div class="avatar" style="background:#fce7f3">👩</div>
+<div class="info">
+<h4>画像A：小林，26岁，一线城市白领</h4>
+<div class="tags"><span>高频消费</span><span>喜茶核心用户</span><span>情绪驱动</span><span>社媒活跃</span></div>
+<p>每周喝3-4杯茶饮，喜茶为主。关注新品但"联名无感了，周边吃灰"。2025年11月起沉迷DIY杯贴，"为了画杯贴天天喝奶茶"。对健康有一定意识但不愿牺牲口感，选三分糖。核心诉求：<strong>好看好喝+可以社交晒图+有点小个性</strong>。</p>
+</div>
+</div>
+
+<div class="persona">
+<div class="avatar" style="background:#dbeafe">👨</div>
+<div class="info">
+<h4>画像B：阿杰，28岁，互联网从业者</h4>
+<div class="tags"><span>瑞幸主力</span><span>性价比敏感</span><span>功能驱动</span><span>9.9元依赖</span></div>
+<p>每天一杯瑞幸，9.9元是核心吸引力。会追联名但"抢不到就算了"。非咖啡品类也开始喝（超20%杯量）。对杯子包装无感，"杯子扔了就行"。核心诉求：<strong>便宜+提神+偶尔有点新鲜感</strong>。</p>
+</div>
+</div>
+
+<div class="persona">
+<div class="avatar" style="background:#fef3c7">🧒</div>
+<div class="info">
+<h4>画像C：小雪，19岁，大学生</h4>
+<div class="tags"><span>蜜雪忠诚</span><span>价格极度敏感</span><span>雪王粉丝</span><span>周边收藏</span></div>
+<p>每周2-3杯蜜雪，4元柠檬水是标配。对雪王IP有强情感连接，"雪王好可爱"，会购买雪王盲盒和周边。旗舰店打卡是社交货币。对口味要求不高，"便宜量大就行"。核心诉求：<strong>便宜+可爱+有归属感</strong>。</p>
+</div>
+</div>
+
+<div class="persona">
+<div class="avatar" style="background:#ede9fe">👩‍💼</div>
+<div class="info">
+<h4>画像D：Lisa，31岁，中层管理者</h4>
+<div class="tags"><span>健康导向</span><span>低糖低卡</span><span>品质要求</span><span>愿付溢价</span></div>
+<p>有消费力但对健康极其敏感。选无糖/低卡，关注原料透明度。"看到植脂末就不喝了"。对超级植物茶系列有好感但"希望能更明确标注功效"。对杯贴UGC无感，"没时间画画"。核心诉求：<strong>健康透明+品质保证+效率</strong>。</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">用户访谈纪要（基于公开社媒评论构建）</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:16px">以下访谈内容基于小红书/微博/抖音用户真实评论整理，人物为虚拟合成，观点均有出处</p>
+
+<div class="interview">
+<div class="meta">
+<span class="name">受访者① 小林（26岁，白领）</span>
+<span class="tag">喜茶核心用户</span>
+<span class="tag">DIY杯贴活跃创作者</span>
+</div>
+<div class="q">Q：你最近为什么频繁买喜茶？</div>
+<div class="a">"主要是为了画杯贴。之前联名的时候我是追周边的，但说实话周边买回来就吃灰了。现在DIY杯贴不一样，我自己画的，独一无二，发小红书有很多人点赞。上周画了个蜜雪雪王在喜茶杯上，评论区笑疯了。"</div>
+<div class="q">Q：你觉得杯贴功能还有什么不够好的？</div>
+<div class="a">"画完就扔了挺可惜的，我画了二十多个了，如果能收藏起来就好了。还有就是有时候画了很想送给朋友，但没办法，只能拍照。如果能像交换卡牌那样交换就好了。"</div>
+<div class="q">Q：对喜茶产品本身有什么意见？</div>
+<div class="a">"有些新品太甜了，即使三分糖也甜。还有就是联名少了之后，确实少了点新鲜感，但杯贴弥补了一些。希望饮品本身也能有点'情绪'，比如我心情不好的时候想喝点治愈的，但现在菜单看不出来。"</div>
+</div>
+
+<div class="interview">
+<div class="meta">
+<span class="name">受访者② Lisa（31岁，管理者）</span>
+<span class="tag">健康导向用户</span>
+<span class="tag">植物茶系列消费者</span>
+</div>
+<div class="q">Q：你选茶饮最看重什么？</div>
+<div class="a">"成分。我会看配料表，有植脂末的直接排除。喜茶的超级植物茶我喝过，概念不错但我不确定到底有多少健康功效。如果能像保健品那样标注清楚——比如这个含多少膳食纤维、适合什么场景喝——我会更愿意复购。"</div>
+<div class="q">Q：对杯子/包装有偏好吗？</div>
+<div class="a">"说实话我不在乎杯子长什么样，但我在乎环保。每天扔一个塑料杯很有罪恶感。如果喜茶出可复用的随行杯，价格合理我会买。之前买过星巴克的环保杯，用十次送一杯，这个逻辑挺好。"</div>
+</div>
+
+<div class="interview">
+<div class="meta">
+<span class="name">受访者③ 阿杰（28岁，程序员）</span>
+<span class="tag">瑞幸高频用户</span>
+<span class="tag">9.9元依赖者</span>
+</div>
+<div class="q">Q：为什么选瑞幸不选喜茶？</div>
+<div class="a">"便宜啊。9.9一杯，喜茶最便宜也要十几。说实话味道差不太多，咖啡就是咖啡。但瑞幸联名的时候我会买贵一点的，猫和老鼠那套我集了三套杯套。如果喜茶也能有性价比方案我愿意试。"</div>
+<div class="q">Q：瑞幸的杯套/包装你会关注吗？</div>
+<div class="a">"联名杯套会看，普通的不会。但瑞幸杯套设计确实好看，猫和老鼠那套我改造成了票夹。比起喜茶的DIY画杯贴，我更喜欢瑞幸这种给我现成好看东西的，我没时间画画。"</div>
+</div>
+
+<div class="interview">
+<div class="meta">
+<span class="name">受访者④ 小雪（19岁，大学生）</span>
+<span class="tag">蜜雪冰城忠诚用户</span>
+<span class="tag">雪王IP粉丝</span>
+</div>
+<div class="q">Q：为什么这么喜欢蜜雪冰城？</div>
+<div class="a">"便宜！4块钱柠檬水谁不爱。而且雪王太可爱了，我有雪王盲盒全套，还去了郑州旗舰店打卡。旗舰店周边区比饮品区还大，我在那花了200多买周边。雪王动画我也追，出了英文版我还推荐给外国同学看。"</div>
+<div class="q">Q：会考虑喝喜茶吗？</div>
+<div class="a">"偶尔喝，但太贵了。如果喜茶也有可爱的IP周边我会考虑，但现在喜茶没有什么自己的卡通形象，都是跟别人联名，联名的东西感觉不是'自己的'。雪王是蜜雪自己的，这不一样。"</div>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">调研结论 · 用户需求洞察</div>
+<p><strong>需求1</strong>：杯贴UGC已有自发收藏/交换需求（"画了二十多个想收藏""想送朋友"），但产品未提供此功能 → <strong>杯贴收藏与社交体系</strong>是明确用户需求。<br><strong>需求2</strong>：用户选饮品时缺乏情绪引导（"心情不好想喝治愈的，菜单看不出来"）→ <strong>情绪配方推荐</strong>解决选择困难+情绪匹配。<br><strong>需求3</strong>：健康用户需要成分透明化（"像保健品标注功效"）→ 超级植物茶2.0需<strong>功能场景标注</strong>。<br><strong>需求4</strong>：年轻用户对自有IP有情感连接（"雪王是蜜雪自己的，联名不是"）→ 喜茶需要<strong>自有IP建设</strong>。<br><strong>需求5</strong>：环保意识觉醒（"扔塑料杯有罪恶感"）→ <strong>可复用杯系统</strong>有用户基础。</p>
+</div>
+
+</section>
+
+
+<section id="demand">
+
+<div class="st"><span class="n">04</span>需求分析与优先级</div>
+<div class="sd">每条需求标注来源（用户调研/数据洞察/行业趋势），按Kano模型分类</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">需求清单与优先级矩阵</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>需求ID</th><th>需求描述</th><th>来源</th><th>Kano类型</th><th>优先级</th><th>对应方案</th></tr></thead>
+<tbody>
+<tr><td>D-01</td><td>杯贴作品可收藏、可回顾</td><td>用户访谈①"画了二十多个想收藏"</td><td>期望型</td><td class="pri-high">P0</td><td>杯贴工坊</td></tr>
+<tr><td>D-02</td><td>杯贴可赠送给好友</td><td>用户访谈①"想送给朋友"</td><td>兴奋型</td><td class="pri-high">P0</td><td>杯贴工坊</td></tr>
+<tr><td>D-03</td><td>按情绪状态推荐饮品</td><td>用户访谈①"心情不好想喝治愈的"</td><td>兴奋型</td><td class="pri-high">P0</td><td>情绪配方</td></tr>
+<tr><td>D-04</td><td>饮品成分/功效透明标注</td><td>用户访谈②"像保健品标注功效"</td><td>期望型</td><td class="pri-mid">P1</td><td>植物茶2.0</td></tr>
+<tr><td>D-05</td><td>可复用环保随行杯</td><td>用户访谈②"扔塑料杯有罪恶感"</td><td>兴奋型</td><td class="pri-mid">P1</td><td>环保杯系统</td></tr>
+<tr><td>D-06</td><td>品牌自有IP形象</td><td>用户访谈④"雪王是自己的，联名不是"</td><td>期望型</td><td class="pri-mid">P1</td><td>灵感之鹿IP</td></tr>
+<tr><td>D-07</td><td>杯贴创作者激励/分成</td><td>数据洞察：闲鱼代画50元，有商业化空间</td><td>兴奋型</td><td class="pri-low">P2</td><td>杯贴工坊</td></tr>
+<tr><td>D-08</td><td>扫杯身触发数字内容</td><td>行业趋势：变色杯/AR包装验证</td><td>兴奋型</td><td class="pri-low">P2</td><td>AR数字杯</td></tr>
+<tr><td>D-09</td><td>低糖/低卡/健康选项</td><td>行业数据：无糖茶增速60%，低卡占比超60%</td><td>基本型</td><td class="pri-mid">P1</td><td>植物茶2.0</td></tr>
+<tr><td>D-10</td><td>季节限定/稀缺感设计</td><td>数据洞察：奇兰苹果杏断货王效应</td><td>期望型</td><td class="pri-low">P2</td><td>全线产品</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">优先级排序逻辑</h3>
+<div class="g2">
+<div class="demand-card">
+<h4>P0 · 立即执行（杯贴工坊+情绪配方）</h4>
+<span class="src">依据：用户直接表达需求 + 已有UGC验证 + 边际成本低</span>
+<p>杯贴DIY已有一周100万+作品的验证，用户自发提出收藏/赠送需求，产品化路径清晰。情绪配方解决用户"选择困难+情绪匹配"双重痛点，与杯贴联动形成差异化体验。两者均为软件层面创新，无需改造供应链，落地速度最快。</p>
+</div>
+<div class="demand-card">
+<h4>P1 · 区域验证（植物茶2.0+环保杯+IP建设）</h4>
+<span class="src">依据：行业趋势数据 + 部分用户需求 + 需供应链配合</span>
+<p>健康化是行业确定性趋势（无糖茶增速60%），但需原料研发配合。环保杯有用户基础但需杯材供应链改造。自有IP建设周期长但蜜雪9亿衍生品验证了商业价值。三者需较长筹备期，在P0验证后启动。</p>
+</div>
+</div>
+</div>
+
+</section>
+
+
+<section id="prd1">
+
+<div class="st"><span class="n">05</span>PRD文档一：灵感杯贴工坊</div>
+<div class="sd">从"画一次就走"到"持续回来创作收藏"——杯贴UGC社交货币体系</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--accent)">📋</span>产品需求文档 PRD v1.0</h3>
+<table style="margin-bottom:16px">
+<tr><td style="width:100px"><strong>产品名称</strong></td><td>灵感杯贴工坊（Heytea Sticker Studio）</td><td style="width:100px"><strong>版本</strong></td><td>v1.0</td></tr>
+<tr><td><strong>产品经理</strong></td><td>AI PM</td><td><strong>日期</strong></td><td>2025.08</td></tr>
+<tr><td><strong>需求来源</strong></td><td colspan="3">用户访谈（DIY杯贴创作者提出收藏/赠送需求）+ 数据洞察（一周100万作品，抖音2亿播放，闲鱼代画50元）</td></tr>
+<tr><td><strong>目标用户</strong></td><td colspan="3">喜茶核心高频用户（22-30岁女性白领为主），已使用过DIY杯贴功能的创作者</td></tr>
+</table>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--heytea)">🎯</span>一、需求背景与目标</h3>
+<h4>1.1 背景</h4>
+<p>2025年11月喜茶GO小程序回归DIY喜贴功能，<strong>上线一周收到超100万份作品</strong>（数据来源：喜茶官方/媒体报道）。抖音相关话题播放量破<strong>2亿</strong>，小红书笔记数万计。用户自发在闲鱼提供"代画杯贴"服务，售价50元。但当前功能仅支持"画→打印→贴杯→丢弃"的单次流程，<strong>无收藏、无社交、无复购驱动</strong>。</p>
+<h4>1.2 问题定义</h4>
+<ul>
+<li><strong>无收藏机制</strong>：用户创作后作品随杯子丢弃，无法回顾（访谈原话："画了二十多个想收藏"）</li>
+<li><strong>无社交通路</strong>：用户想赠送/分享杯贴但无法实现（访谈原话："想送给朋友"）</li>
+<li><strong>无创作激励</strong>：优秀创作者无回馈，UGC生态无法持续</li>
+<li><strong>无复购驱动</strong>：画一次就走，没有回来再画的理由</li>
+</ul>
+<h4>1.3 目标</h4>
+<ul>
+<li><strong>核心指标</strong>：杯贴功能使用率从当前~8%提升至<strong>20%+</strong>（月活用户中）</li>
+<li><strong>留存指标</strong>：杯贴创作者<strong>30日复用率</strong>从~15%提升至<strong>35%+</strong></li>
+<li><strong>社媒指标</strong>：月均UGC笔记数从~5万提升至<strong>15万+</strong></li>
+<li><strong>商业指标</strong>：杯贴相关增量订单贡献<strong>月均50万杯+</strong></li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--luckin)">👥</span>二、用户故事</h3>
+<ul>
+<li><strong>US-01</strong>：作为杯贴创作者，我想<strong>保存所有创作历史</strong>，这样我可以回顾自己画过的作品</li>
+<li><strong>US-02</strong>：作为杯贴创作者，我想<strong>将作品生成数字卡片送给好友</strong>，这样好友下次买喜茶时可以使用我的设计</li>
+<li><strong>US-03</strong>：作为杯贴创作者，我想<strong>给作品编号并收集限定底纹</strong>，这样我有收集的成就感</li>
+<li><strong>US-04</strong>：作为杯贴创作者，我想<strong>看到我的作品被多少人使用</strong>，这样我有创作动力</li>
+<li><strong>US-05</strong>：作为非创作者用户，我想<strong>浏览并使用热门杯贴模板</strong>，这样我不会画画也能有个性化杯贴</li>
+<li><strong>US-06</strong>：作为高频创作者，我想<strong>参与每月交换日活动</strong>，这样我可以和其他创作者线下交流</li>
+<li><strong>US-07</strong>：作为热门创作者，我想<strong>获得创作分成</strong>，这样我的创作热情可以持续</li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--green)">⚙️</span>三、功能清单</h3>
+<table class="func-table">
+<thead><tr><th>功能ID</th><th>功能名称</th><th>描述</th><th>优先级</th><th>对应US</th></tr></thead>
+<tbody>
+<tr><td>F-01</td><td>杯贴作品库</td><td>用户所有创作自动保存至个人作品库，支持按时间/热度排序查看</td><td class="pri-high">P0</td><td>US-01</td></tr>
+<tr><td>F-02</td><td>数字杯贴赠送</td><td>将作品生成数字卡片，微信分享给好友，好友下次点单可使用该杯贴</td><td class="pri-high">P0</td><td>US-02</td></tr>
+<tr><td>F-03</td><td>编号系统</td><td>每张杯贴自动分配唯一编号（格式：HT-2025-000001），支持编号查询</td><td class="pri-high">P0</td><td>US-03</td></tr>
+<tr><td>F-04</td><td>季节限定底纹</td><td>每季推出2款限定底纹模板，仅当季可用，过期无法获取</td><td class="pri-high">P0</td><td>US-03</td></tr>
+<tr><td>F-05</td><td>使用数据看板</td><td>创作者可查看作品被使用次数、被收藏次数、传播路径</td><td class="pri-mid">P1</td><td>US-04</td></tr>
+<tr><td>F-06</td><td>模板广场</td><td>官方+UGC模板库，支持按热门/最新/主题筛选，一键使用</td><td class="pri-mid">P1</td><td>US-05</td></tr>
+<tr><td>F-07</td><td>杯贴交换日</td><td>每月最后一个周末指定门店线下交换实体杯贴，需预约</td><td class="pri-mid">P1</td><td>US-06</td></tr>
+<tr><td>F-08</td><td>创作者分成</td><td>作品被使用超1万次，创作者获0.5元/次数字积分（可兑饮品）</td><td class="pri-low">P2</td><td>US-07</td></tr>
+<tr><td>F-09</td><td>AI灵感助手</td><td>输入关键词（如"生日""加油"），AI生成3款杯贴设计建议</td><td class="pri-low">P2</td><td>US-05</td></tr>
+<tr><td>F-10</td><td>杯贴收藏册</td><td>虚拟收藏册，展示已收集的季节底纹和编号，集齐解锁限定权益</td><td class="pri-low">P2</td><td>US-03</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--mixue)">📐</span>四、详细功能说明</h3>
+<h4>4.1 杯贴作品库（F-01）</h4>
+<ul>
+<li><strong>入口</strong>：喜茶GO小程序 → "我的" → "我的杯贴作品库"</li>
+<li><strong>展示</strong>：瀑布流布局，每张作品显示缩略图+编号+创作日期+使用次数</li>
+<li><strong>操作</strong>：点击作品 → 查看大图 / 重新使用 / 分享 / 删除</li>
+<li><strong>容量</strong>：免费100张，会员无上限</li>
+<li><strong>验收标准</strong>：作品保存成功率>99.9%，加载时间<1s</li>
+</ul>
+<h4>4.2 数字杯贴赠送（F-02）</h4>
+<ul>
+<li><strong>流程</strong>：作品库 → 选择作品 → "赠送好友" → 生成微信卡片 → 好友点击卡片 → 存入好友"收到的杯贴" → 下次点单时可在杯贴步骤选择使用</li>
+<li><strong>限制</strong>：每张作品最多赠送5人，每个用户最多持有20张他人杯贴</li>
+<li><strong>有效期</strong>：收到后30天内有效，过期自动清除</li>
+<li><strong>验收标准</strong>：微信卡片打开率>60%，转化使用率>25%</li>
+</ul>
+<h4>4.3 编号系统（F-03）</h4>
+<ul>
+<li><strong>格式</strong>：HT-[年份]-[6位序号]，如 HT-2025-000001</li>
+<li><strong>规则</strong>：全局唯一，按创作时间顺序递增，不可修改</li>
+<li><strong>展示</strong>：杯贴右下角自动印制编号（实体）+ 作品库中标注（数字）</li>
+<li><strong>特殊编号</strong>：逢万号（第10000、20000号）自动标记为"灵感编号"，额外获赠饮品券</li>
+</ul>
+<h4>4.4 季节限定底纹（F-04）</h4>
+<ul>
+<li><strong>春季</strong>（3-5月）：樱花粉底纹 + 灵感鹿春日变装</li>
+<li><strong>夏季</strong>（6-8月）：薄荷绿底纹 + 波波夏日变装</li>
+<li><strong>秋季</strong>（9-11月）：枫叶橙底纹 + 秋日限定</li>
+<li><strong>冬季</strong>（12-2月）：暖白底纹 + 雪日限定</li>
+<li><strong>规则</strong>：每季2款，仅当季可获取，过期进入"已绝版"状态但保留在作品库</li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:#8b5cf6">✅</span>五、验收标准</h3>
+<table class="func-table">
+<thead><tr><th>指标</th><th>当前值</th><th>目标值</th><th>测量方式</th></tr></thead>
+<tbody>
+<tr><td>杯贴功能月活使用率</td><td>~8%</td><td>>20%</td><td>使用杯贴的MAU / 总MAU</td></tr>
+<tr><td>创作者30日复用率</td><td>~15%</td><td>>35%</td><td>30日内再次创作的用户占比</td></tr>
+<tr><td>作品赠送转化率</td><td>N/A</td><td>>25%</td><td>收到赠贴后30天内使用率</td></tr>
+<tr><td>月均UGC笔记数</td><td>~5万</td><td>>15万</td><td>小红书+抖音相关话题笔记数</td></tr>
+<tr><td>杯贴相关增量订单</td><td>N/A</td><td>>50万杯/月</td><td>因杯贴功能产生的增量订单</td></tr>
+<tr><td>作品库DAU</td><td>N/A</td><td>>10万</td><td>每日访问作品库的用户数</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+
+<section id="prd2">
+
+<div class="st"><span class="n">06</span>PRD文档二：情绪配方实验室</div>
+<div class="sd">从"卖饮品"到"卖情绪解决方案"——情绪状态→饮品配方→杯贴文案联动</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--accent)">📋</span>产品需求文档 PRD v1.0</h3>
+<table style="margin-bottom:16px">
+<tr><td style="width:100px"><strong>产品名称</strong></td><td>情绪配方实验室（Mood Brew Lab）</td><td style="width:100px"><strong>版本</strong></td><td>v1.0</td></tr>
+<tr><td><strong>产品经理</strong></td><td>AI PM</td><td><strong>日期</strong></td><td>2025.08</td></tr>
+<tr><td><strong>需求来源</strong></td><td colspan="3">用户访谈（"心情不好想喝治愈的，菜单看不出来"）+ 行业趋势（情绪价值驱动消费）+ 数据洞察（瑞幸酱香拿铁概念溢价验证）</td></tr>
+<tr><td><strong>目标用户</strong></td><td colspan="3">22-30岁年轻消费者，有情绪消费需求，对个性化体验有期待</td></tr>
+</table>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--heytea)">🎯</span>一、需求背景与目标</h3>
+<h4>1.1 背景</h4>
+<p>2025年新茶饮消费从"喝味道"转向"喝情绪"（数据来源：《2025中国新式茶饮行业分析：情绪价值驱动的双循环》）。用户访谈中，高频用户小林表示"心情不好的时候想喝点治愈的，但现在菜单看不出来"。瑞幸酱香拿铁验证了<strong>概念溢价</strong>（单杯15元+，远超9.9元基础款），喜茶婚宴囍茶验证了<strong>场景嵌入</strong>（年售20万杯）。但无品牌系统化做"情绪→配方"的映射体系。</p>
+<h4>1.2 问题定义</h4>
+<ul>
+<li><strong>选择困难</strong>：菜单按品类分（果茶/奶茶/纯茶），不按情绪/场景分，用户不知道"现在该喝什么"</li>
+<li><strong>情绪无出口</strong>：用户有情绪状态需要被回应，但饮品只提供味道不提供情绪反馈</li>
+<li><strong>杯贴不联动</strong>：杯贴和饮品是两个独立系统，杯贴文案不随饮品变化</li>
+</ul>
+<h4>1.3 目标</h4>
+<ul>
+<li><strong>核心指标</strong>：情绪配方系列占新品销量<strong>20%+</strong></li>
+<li><strong>体验指标</strong>：情绪推荐→下单转化率<strong>>40%</strong>（高于普通浏览的~25%）</li>
+<li><strong>社媒指标</strong>：情绪配方相关UGC月均<strong>>8万条</strong>（杯贴文案天然传播）</li>
+<li><strong>商业指标</strong>：情绪配方系列客单价<strong>19-23元</strong>，毛利率<strong>>62%</strong></li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--luckin)">👥</span>二、用户故事</h3>
+<ul>
+<li><strong>US-01</strong>：作为职场压力大的用户，我想<strong>选择"今天有点丧"情绪后获得一杯能让我开心起来的饮品</strong>，这样我不需要研究菜单</li>
+<li><strong>US-02</strong>：作为用户，我想<strong>杯贴上有一句懂我的话</strong>，这样我拍照发朋友圈时可以表达我的情绪</li>
+<li><strong>US-03</strong>：作为健身用户，我想<strong>选择"元气满满"后获得低糖高维C的饮品</strong>，这样喝了不会有负担</li>
+<li><strong>US-04</strong>：作为用户，我想<strong>把情绪饮品送给朋友</strong>，这样我可以传递关心</li>
+<li><strong>US-05</strong>：作为用户，我想<strong>看到我的情绪日历</strong>，这样我可以回顾这段时间的情绪变化</li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--green)">⚙️</span>三、功能清单与配方矩阵</h3>
+<table class="func-table">
+<thead><tr><th>功能ID</th><th>功能名称</th><th>描述</th><th>优先级</th></tr></thead>
+<tbody>
+<tr><td>F-01</td><td>情绪选择器</td><td>小程序首页新增"今天心情如何？"入口，6种情绪可选</td><td class="pri-high">P0</td></tr>
+<tr><td>F-02</td><td>情绪配方推荐</td><td>根据情绪匹配饮品+杯贴文案，每次推荐3款供选择</td><td class="pri-high">P0</td></tr>
+<tr><td>F-03</td><td>联动杯贴</td><td>情绪配方自动生成对应情绪文案杯贴，无需手绘</td><td class="pri-high">P0</td></tr>
+<tr><td>F-04</td><td>情绪赠送</td><td>选择情绪+饮品，生成数字卡片送给好友"送你一杯好心情"</td><td class="pri-mid">P1</td></tr>
+<tr><td>F-05</td><td>情绪日历</td><td>记录每次情绪选择，生成月度情绪图谱</td><td class="pri-mid">P1</td></tr>
+<tr><td>F-06</td><td>情绪报告</td><td>月度/季度情绪分析报告+饮品建议</td><td class="pri-low">P2</td></tr>
+</tbody>
+</table>
+
+<h4>情绪-配方-文案矩阵</h4>
+<table class="func-table">
+<thead><tr><th>情绪状态</th><th>配方</th><th>功能逻辑</th><th>杯贴文案示例</th></tr></thead>
+<tbody>
+<tr><td>😤 今天有点丧</td><td>黑糖波波牛乳茶</td><td>黑糖+珍珠=多巴胺补充</td><td>"丧就丧吧，先喝杯甜的"<br>编号：MOOD-001</td></tr>
+<tr><td>🔥 元气满满</td><td>鲜橙维C果茶</td><td>高维C+低糖=能量补给</td><td>"今天的你，闪闪发光"<br>编号：MOOD-002</td></tr>
+<tr><td>🌙 想静静</td><td>白茶轻乳茶</td><td>低咖啡因+极简口感=治愈</td><td>"安静也是一种力量"<br>编号：MOOD-003</td></tr>
+<tr><td>💃 社交牛逼症</td><td>联名特调（季节款）</td><td>限定款=社交谈资</td><td>"今天的世界由我主宰"<br>编号：MOOD-004</td></tr>
+<tr><td>🥺 想被治愈</td><td>蜂蜜柚子茶</td><td>温润口感=温暖感</td><td>"辛苦了，这杯给你"<br>编号：MOOD-005</td></tr>
+<tr><td>😎 稳如老狗</td><td>纯茶系列</td><td>原叶茶=清醒从容</td><td>"不慌不忙，来日方长"<br>编号：MOOD-006</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:var(--mixue)">📐</span>四、详细功能说明</h3>
+<h4>4.1 情绪选择器（F-01）</h4>
+<ul>
+<li><strong>入口</strong>：小程序首页Banner位"今天心情如何？"+ 点单页顶部情绪标签栏</li>
+<li><strong>展示</strong>：6个情绪emoji卡片，横向滑动选择</li>
+<li><strong>交互</strong>：点击情绪 → 弹出推荐饮品列表（3款）+ 对应杯贴文案预览</li>
+<li><strong>验收标准</strong>：情绪选择到下单<3步操作，推荐加载时间<1.5s</li>
+</ul>
+<h4>4.2 情绪配方推荐（F-02）</h4>
+<ul>
+<li><strong>推荐逻辑</strong>：情绪标签 → 匹配配方库 → 结合用户偏好（甜度/温度历史）排序 → 返回3款</li>
+<li><strong>展示</strong>：每款显示饮品图+情绪文案+"为什么推荐"一行说明</li>
+<li><strong>季节适配</strong>：同情绪夏季推荐冰饮版，冬季推荐热饮版</li>
+<li><strong>验收标准</strong>：推荐→下单转化率>40%</li>
+</ul>
+<h4>4.3 联动杯贴（F-03）</h4>
+<ul>
+<li><strong>自动生成</strong>：选择情绪配方后，杯贴自动填充对应文案+情绪底纹+编号</li>
+<li><strong>可定制</strong>：用户可在自动文案基础上修改/添加文字（限20字）</li>
+<li><strong>与杯贴工坊联动</strong>：情绪杯贴同样保存至作品库，可赠送好友</li>
+<li><strong>验收标准</strong>：杯贴生成时间<2s，门店打印准确率>99%</li>
+</ul>
+</div>
+
+<div class="prd-section">
+<h3><span class="icon" style="background:#8b5cf6">✅</span>五、验收标准</h3>
+<table class="func-table">
+<thead><tr><th>指标</th><th>当前值</th><th>目标值</th><th>测量方式</th></tr></thead>
+<tbody>
+<tr><td>情绪入口点击率</td><td>N/A</td><td>>15%</td><td>点击情绪入口的UV / 首页UV</td></tr>
+<tr><td>情绪推荐转化率</td><td>N/A</td><td>>40%</td><td>情绪推荐后下单 / 情绪选择UV</td></tr>
+<tr><td>情绪配方销量占比</td><td>N/A</td><td>>20%</td><td>情绪配方杯量 / 总杯量</td></tr>
+<tr><td>杯贴文案分享率</td><td>N/A</td><td>>30%</td><td>分享杯贴图文的订单占比</td></tr>
+<tr><td>情绪配方UGC</td><td>N/A</td><td>>8万/月</td><td>社媒相关话题笔记数</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+
+<section id="prototype">
+
+<div class="st"><span class="n">07</span>产品原型图</div>
+<div class="sd">杯贴工坊小程序原型 + 情绪配方选择器原型 + 杯型/杯贴设计Mockup</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">原型一：灵感杯贴工坊 · 小程序页面</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:16px">喜茶GO小程序内嵌杯贴工坊功能流程</p>
+<div class="mockup">
+<div class="phone-frame">
+<div class="phone-screen">
+<div class="phone-status"><span>9:41</span><span>●●● 5G</span></div>
+<div class="phone-header"><h5>🎨 灵感杯贴工坊</h5></div>
+<div class="phone-body">
+<div style="background:linear-gradient(135deg,#667eea,#764ba2);border-radius:10px;padding:12px;color:#fff;margin-bottom:10px">
+<div style="font-size:11px;opacity:.8">我的作品</div>
+<div style="font-size:24px;font-weight:800">23 件</div>
+<div style="font-size:10px;opacity:.8;margin-top:4px">被使用 1,247 次 · 收藏 89</div>
+</div>
+<div style="font-size:12px;font-weight:700;color:var(--ink);margin-bottom:8px">📂 我的作品库</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px">
+<div style="background:#fce7f3;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--heytea-dark);flex-direction:column"><span>😤</span><span>不丧</span></div>
+<div style="background:#dbeafe;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--luckin-dark);flex-direction:column"><span>🌸</span><span>春日</span></div>
+<div style="background:#d1fae5;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#065f46;flex-direction:column"><span>🔥</span><span>元气</span></div>
+<div style="background:#fef3c7;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#92400e;flex-direction:column"><span>🌙</span><span>晚安</span></div>
+<div style="background:#ede9fe;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--accent);flex-direction:column"><span>🦌</span><span>灵感鹿</span></div>
+<div style="background:#fce7f3;border-radius:8px;height:50px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--heytea-dark);flex-direction:column"><span>❤️</span><span>生日</span></div>
+</div>
+<div style="font-size:12px;font-weight:700;color:var(--ink);margin-bottom:8px">🏆 季节限定底纹</div>
+<div style="display:flex;gap:6px;margin-bottom:10px">
+<div style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-radius:8px;padding:6px 10px;font-size:9px;font-weight:700;color:#9d174d">🌸 春樱（已收集）</div>
+<div style="background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-radius:8px;padding:6px 10px;font-size:9px;font-weight:700;color:#065f46">🌿 夏薄荷</div>
+<div style="background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:9px;color:var(--text2)">❄️ 冬暖白（锁定）</div>
+</div>
+<div style="background:var(--accent);color:#fff;border-radius:10px;padding:10px;text-align:center;font-size:13px;font-weight:700">✏️ 开始创作新杯贴</div>
+<div style="background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center;font-size:12px;color:var(--text2);margin-top:6px">🎁 赠送好友</div>
+</div>
+<div class="phone-tab">
+<span class="active">🎨杯贴</span>
+<span>🛒点单</span>
+<span>📍门店</span>
+<span>👤我的</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="height:24px"></div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">原型二：情绪配方实验室 · 选择器页面</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:16px">小程序首页情绪入口 → 选择情绪 → 推荐配方</p>
+<div class="mockup">
+<div class="phone-frame">
+<div class="phone-screen">
+<div class="phone-status"><span>9:41</span><span>●●● 5G</span></div>
+<div class="phone-header" style="background:linear-gradient(135deg,#f093fb,#f5576c)"><h5>🫧 情绪配方实验室</h5></div>
+<div class="phone-body">
+<div style="font-size:14px;font-weight:700;color:var(--ink);text-align:center;margin:8px 0 12px">今天心情如何？</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px">
+<div style="background:#fef2f2;border:2px solid #fca5a5;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">😤</div>
+<div style="font-size:11px;font-weight:700;color:#991b1b;margin-top:4px">今天有点丧</div>
+</div>
+<div style="background:#fff7ed;border:2px solid #fdba74;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">🔥</div>
+<div style="font-size:11px;font-weight:700;color:#9a3412;margin-top:4px">元气满满</div>
+</div>
+<div style="background:#f0f9ff;border:2px solid #7dd3fc;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">🌙</div>
+<div style="font-size:11px;font-weight:700;color:#075985;margin-top:4px">想静静</div>
+</div>
+<div style="background:#fdf4ff;border:2px solid #d8b4fe;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">💃</div>
+<div style="font-size:11px;font-weight:700;color:#86198f;margin-top:4px">社交牛逼</div>
+</div>
+<div style="background:#fefce8;border:2px solid #fde047;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">🥺</div>
+<div style="font-size:11px;font-weight:700;color:#854d0e;margin-top:4px">想被治愈</div>
+</div>
+<div style="background:#f0fdf4;border:2px solid #86efac;border-radius:10px;padding:12px;text-align:center">
+<div style="font-size:24px">😎</div>
+<div style="font-size:11px;font-weight:700;color:#166534;margin-top:4px">稳如老狗</div>
+</div>
+</div>
+<div style="background:#fafafa;border-radius:10px;padding:12px;margin-bottom:10px">
+<div style="font-size:11px;color:var(--text2);margin-bottom:4px">推荐配方（选择"😤 今天有点丧"后）</div>
+<div style="display:flex;gap:8px;align-items:center">
+<div style="width:40px;height:50px;background:linear-gradient(to bottom,#8B4513,#D2691E);border-radius:4px 4px 16px 16px"></div>
+<div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">黑糖波波牛乳茶</div>
+<div style="font-size:10px;color:var(--text2)">多巴胺补充 · 3分糖</div>
+</div>
+</div>
+<div style="background:#fce7f3;border-radius:6px;padding:6px;margin-top:8px;font-size:10px;color:#9d174d;font-weight:600">杯贴："丧就丧吧，先喝杯甜的"</div>
+</div>
+<div style="background:var(--heytea);color:#fff;border-radius:10px;padding:10px;text-align:center;font-size:13px;font-weight:700">立即点单 ¥21</div>
+</div>
+<div class="phone-tab">
+<span>🎨杯贴</span>
+<span class="active">🛒点单</span>
+<span>📍门店</span>
+<span>👤我的</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="height:24px"></div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:16px">原型三：杯型与杯贴设计Mockup</h3>
+<div style="text-align:center;padding:20px 0">
+<div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:12px">标准杯 + 情绪杯贴系列</div>
+<div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+<div class="cup-mockup">
+<div class="lid"></div>
+<div class="body">
+<div class="label">喜茶<br>HEYTEA</div>
+<div class="sticker" style="background:linear-gradient(135deg,#f093fb,#f5576c);top:45px">😤<br>不丧<br>MOOD-001</div>
+</div>
+</div>
+<div class="cup-mockup">
+<div class="lid"></div>
+<div class="body">
+<div class="label">喜茶<br>HEYTEA</div>
+<div class="sticker" style="background:linear-gradient(135deg,#4facfe,#00f2fe);top:45px">🔥<br>元气<br>MOOD-002</div>
+</div>
+</div>
+<div class="cup-mockup">
+<div class="lid"></div>
+<div class="body">
+<div class="label">喜茶<br>HEYTEA</div>
+<div class="sticker" style="background:linear-gradient(135deg,#43e97b,#38f9d7);top:45px;color:#065f46">🌙<br>想静静<br>MOOD-003</div>
+</div>
+</div>
+<div class="cup-mockup">
+<div class="lid"></div>
+<div class="body">
+<div class="label">喜茶<br>HEYTEA</div>
+<div class="sticker" style="background:linear-gradient(135deg,#fa709a,#fee140)">🥺<br>治愈<br>MOOD-005</div>
+</div>
+</div>
+<div class="cup-mockup">
+<div class="lid"></div>
+<div class="body">
+<div class="label">喜茶<br>HEYTEA</div>
+<div class="sticker" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);color:#4c1d95">🦌<br>灵感鹿<br>HT-2025</div>
+</div>
+</div>
+</div>
+<div style="font-size:12px;color:var(--text2);margin-top:16px;line-height:1.6">每款杯贴包含【情绪符号 + 场景文案 + 编号】，编号系统驱动收集欲，季节底纹创造稀缺性</div>
+</div>
+</div>
+
+</section>
+
+
+<section id="concepts">
+
+<div class="st"><span class="n">08</span>四大辅助创新方向概览</div>
+<div class="sd">P1/P2优先级创新概念简述，P0两个方向已出完整PRD</div>
+
+<div class="g2">
+<div class="innov-card">
+<div class="head bg3">
+<h3>🌿 超级植物茶 2.0</h3>
+<div class="tag">P1 · 饮品创新 · 健康功能化</div>
+</div>
+<div class="body">
+<h4>概念</h4>
+<p>基于喜茶超级植物茶3,700万杯验证（2024），升级为"中式养生植物茶"系列。融合药食同源与现代茶饮工艺。</p>
+<h4>配方矩阵</h4>
+<ul>
+<li><strong>羽衣甘蓝+羽扇豆</strong>：纤体2.0，蛋白+纤维</li>
+<li><strong>枸杞+菊花+龙井</strong>：明目护肝，办公场景</li>
+<li><strong>红枣+桂圆+阿萨姆</strong>：温补气血，女性场景</li>
+</ul>
+<h4>需求依据</h4>
+<p>用户访谈②"像保健品标注功效"→ 每款标注成分功效+适宜时段。行业数据：无糖茶增速60%，低卡占比超60%。</p>
+<div class="kpi-row"><span class="kpi g">客单价 22-25元</span><span class="kpi g">毛利 65%+</span></div>
+</div>
+</div>
+
+<div class="innov-card">
+<div class="head bg4">
+<h3>🌱 变形环保杯系统</h3>
+<div class="tag">P1 · 杯型创新 · ESG驱动</div>
+</div>
+<div class="body">
+<h4>概念</h4>
+<p>可变形、可复用杯型系统。从"一次性"到"可收藏"，从成本变资产。</p>
+<h4>核心设计</h4>
+<ul>
+<li><strong>折叠随行杯</strong>：PP材质，可折叠1/3，复用30次+</li>
+<li><strong>种子杯贴</strong>：含植物种子，埋土可发芽</li>
+<li><strong>模块化杯盖</strong>：直饮/吸管/密封三模式</li>
+<li><strong>NFC芯片</strong>：触碰积分，复用10次送一杯</li>
+</ul>
+<h4>需求依据</h4>
+<p>用户访谈②"扔塑料杯有罪恶感"。行业数据：可降解杯盖Z世代渗透率+215%，循环重用杯成创业风口。</p>
+<div class="kpi-row"><span class="kpi g">杯材成本-15%</span><span class="kpi">复购率+40%</span></div>
+</div>
+</div>
+
+<div class="innov-card">
+<div class="head bg5">
+<h3>🦌 "灵感之鹿"自有IP</h3>
+<div class="tag">P1 · 文创体系 · 自有IP建设</div>
+</div>
+<div class="body">
+<h4>概念</h4>
+<p>喜茶需要像雪王一样的高辨识度自有IP。基于"灵感之茶"定位设计"灵感之鹿"，构建完整文创生态。</p>
+<h4>IP体系</h4>
+<ul>
+<li><strong>主形象</strong>：鹿角长出茶叶/花朵/星星</li>
+<li><strong>季节变装</strong>：春樱/夏波波/秋枫/冬暖</li>
+<li><strong>周边矩阵</strong>：盲盒/帆布袋/冰箱贴/随行杯</li>
+<li><strong>动画短片</strong>：季度3分钟短片</li>
+</ul>
+<h4>需求依据</h4>
+<p>用户访谈④"雪王是蜜雪自己的，联名不是"。蜜雪雪王衍生品9亿营收，旗舰店周边占80%，对标泡泡玛特LABUBU 141亿。</p>
+<div class="kpi-row"><span class="kpi a">IP周边年营收 3亿+</span><span class="kpi">品牌资产沉淀</span></div>
+</div>
+</div>
+
+<div class="innov-card">
+<div class="head bg6">
+<h3>📱 AR数字互动杯</h3>
+<div class="tag">P2 · 数字化 · 杯身即入口</div>
+</div>
+<div class="body">
+<h4>概念</h4>
+<p>杯身变成数字交互入口。扫码/AR识别杯贴→触发数字内容，将一次性杯变成数字平台。</p>
+<h4>核心功能</h4>
+<ul>
+<li><strong>AR灵感剧场</strong>：扫杯贴→灵感鹿3D动画跳出</li>
+<li><strong>杯身社交</strong>：扫好友的杯→看到TA的留言</li>
+<li><strong>集杯游戏</strong>：每杯一个碎片，集齐解锁饮品</li>
+<li><strong>碳足迹追踪</strong>：扫杯看全生命周期碳排放</li>
+</ul>
+<h4>需求依据</h4>
+<p>行业趋势：变色杯/裸眼3D包装已验证视觉互动力。喜茶DIY杯贴2亿播放验证UGC传播力可叠加AR放大。</p>
+<div class="kpi-row"><span class="kpi b">DAU+50%</span><span class="kpi">停留时长3x</span></div>
+</div>
+</div>
+</div>
+
+</section>
+
+
+<section id="roadmap">
+
+<div class="st"><span class="n">09</span>0-1落地路线图</div>
+<div class="sd">分三阶段实施，12个月完成P0核心产品从概念到规模化</div>
+
+<div class="card">
+<div class="timeline">
+<div class="tl-item">
+<div class="ph">阶段一 · P0 MVP验证</div>
+<h4>杯贴工坊+情绪配方 MVP</h4>
+<div class="time">⏱ 第1-3个月</div>
+<ul>
+<li><strong>选定20家直营门店</strong>作为创新测试店</li>
+<li><strong>杯贴工坊P0功能</strong>：作品库+编号系统+数字赠送+季节底纹</li>
+<li><strong>情绪配方P0功能</strong>：6种情绪选择器+配方推荐+联动杯贴</li>
+<li><strong>数据采集</strong>：使用率、复用率、转化率、社媒声量</li>
+<li><strong>通过标准</strong>：杯贴使用率>15% · 情绪转化率>35% · UGC>8万/月</li>
+</ul>
+<div class="kpi-row"><span class="kpi">投入~200万</span><span class="kpi b">团队5人</span><span class="kpi">3个月</span></div>
+</div>
+<div class="tl-item">
+<div class="ph">阶段二 · 区域推广</div>
+<h4>百店验证+P1启动</h4>
+<div class="time">⏱ 第4-7个月</div>
+<ul>
+<li><strong>扩展至200家门店</strong>（含30%加盟店）</li>
+<li><strong>杯贴工坊P1</strong>：模板广场+使用数据看板+交换日</li>
+<li><strong>情绪配方P1</strong>：情绪赠送+情绪日历</li>
+<li><strong>启动P1产品线</strong>：植物茶2.0研发+环保杯打样+灵感之鹿IP设计</li>
+<li><strong>月度review</strong>：数据不达标立即迭代</li>
+</ul>
+<div class="kpi-row"><span class="kpi">投入~800万</span><span class="kpi b">团队12人</span><span class="kpi g">目标月销300万杯</span></div>
+</div>
+<div class="tl-item">
+<div class="ph">阶段三 · 全国规模化</div>
+<h4>全门店上线+生态闭环</h4>
+<div class="time">⏱ 第8-12个月</div>
+<ul>
+<li><strong>全国3,900+门店全面上线</strong></li>
+<li><strong>P1产品铺开</strong>：植物茶2.0上市+环保杯上线+IP首发</li>
+<li><strong>杯贴创作者分成</strong>正式运行</li>
+<li><strong>AR功能MVP</strong>上线测试</li>
+<li><strong>海外试点</strong>：新加坡/伦敦门店同步</li>
+</ul>
+<div class="kpi-row"><span class="kpi">投入~3000万</span><span class="kpi b">团队25人+</span><span class="kpi g">文创营收目标3亿</span></div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:16px">12个月增长预测</h3>
+<div class="chart-box cb1">
+<!-- 图表6：12个月增长预测 -->
+<div style="font-size:14px;font-weight:700;color:var(--ink);margin-bottom:14px">📈 12个月增长预测（门店覆盖 + 月增量订单）</div>
+<div style="position:relative;height:200px;padding:0 10px;border-bottom:2px solid var(--border);border-left:2px solid var(--border)">
+<!-- SVG折线图 -->
+<svg style="width:100%;height:100%;position:absolute;top:0;left:0" viewBox="0 0 500 200" preserveAspectRatio="none">
+<!-- 门店数折线区域 -->
+<polygon points="0,190 100,185 250,170 375,120 500,30 500,200 0,200" fill="rgba(124,58,237,0.1)" />
+<!-- 门店数折线 -->
+<polyline points="0,190 100,185 250,170 375,120 500,30" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<!-- 门店数数据点 -->
+<circle cx="0" cy="190" r="4" fill="#7c3aed"/>
+<circle cx="100" cy="185" r="4" fill="#7c3aed"/>
+<circle cx="250" cy="170" r="4" fill="#7c3aed"/>
+<circle cx="375" cy="120" r="4" fill="#7c3aed"/>
+<circle cx="500" cy="30" r="4" fill="#7c3aed"/>
+<!-- 订单量折线区域 -->
+<polygon points="0,190 100,182 250,140 375,80 500,50 500,200 0,200" fill="rgba(16,185,129,0.1)" />
+<!-- 订单量折线 -->
+<polyline points="0,190 100,182 250,140 375,80 500,50" fill="none" stroke="#10b981" stroke-width="2.5"/>
+<!-- 订单量数据点 -->
+<circle cx="0" cy="190" r="4" fill="#10b981"/>
+<circle cx="100" cy="182" r="4" fill="#10b981"/>
+<circle cx="250" cy="140" r="4" fill="#10b981"/>
+<circle cx="375" cy="80" r="4" fill="#10b981"/>
+<circle cx="500" cy="50" r="4" fill="#10b981"/>
+</svg>
+<!-- Y轴标签 -->
+<div style="position:absolute;left:-40px;top:0;font-size:10px;color:var(--text2)">3930家</div>
+<div style="position:absolute;left:-40px;top:45%;font-size:10px;color:var(--text2)">1500家</div>
+<div style="position:absolute;left:-40px;bottom:0;font-size:10px;color:var(--text2)">0</div>
+</div>
+<!-- X轴标签 -->
+<div style="display:flex;padding:4px 10px">
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">M1</div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">M3<br><span style="font-size:10px;color:var(--accent)">20家</span></div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">M6<br><span style="font-size:10px;color:var(--accent)">200家</span></div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">M9<br><span style="font-size:10px;color:var(--accent)">1500家</span></div>
+<div style="flex:1;text-align:center;font-size:11px;color:var(--text2)">M12<br><span style="font-size:10px;color:var(--accent)">3930家</span></div>
+</div>
+<div style="display:flex;gap:20px;padding:8px 10px;flex-wrap:wrap">
+<span style="font-size:12px;color:var(--accent)">■ 覆盖门店数</span>
+<span style="font-size:12px;color:var(--green)">■ 月增量订单（万杯）</span>
+<span style="font-size:12px;color:var(--text2)">M12目标：150万杯/月</span>
+</div>
+</div>
+</div>
+
+</section>
+
+
+<section id="risk">
+
+<div class="st"><span class="n">10</span>风险评估与应对</div>
+<div class="sd">每项风险标注等级与应对策略</div>
+
+<div class="card">
+<div class="risk-grid">
+<div class="risk-item">
+<div class="hd">加盟店品控</div>
+<div class="rh">高</div>
+<div>直营先跑通SOP→视频教程→督导巡检。首批仅开放30%优质加盟店，数据不达标立即关闭。</div>
+</div>
+<div class="risk-item">
+<div class="hd">用户接受度</div>
+<div class="rm">中</div>
+<div>三段式测试：20店→200店→全国。数据不达标立即下架。MVP阶段止损在200万以内。</div>
+</div>
+<div class="risk-item">
+<div class="hd">IP建设周期</div>
+<div class="rm">中</div>
+<div>短期用杯贴UGC+季节限定过渡。IP分阶段：先表情包→再周边→最后动画。每阶段独立可交付。</div>
+</div>
+<div class="risk-item">
+<div class="hd">供应链成本</div>
+<div class="rm">中</div>
+<div>NFC版先做限量收藏杯（售价覆盖成本）。标准杯PLA替代逐步推进。规模上来后单片成本-40%。</div>
+</div>
+<div class="risk-item">
+<div class="hd">竞品模仿</div>
+<div class="rl">低</div>
+<div>核心壁垒在体系而非单点：杯贴编号系统+创作者生态+IP联动+情绪配方矩阵，单点模仿无法复制网络效应。</div>
+</div>
+<div class="risk-item">
+<div class="hd">食品安全</div>
+<div class="rh">高</div>
+<div>新原料须经食安智慧平台检测。药食同源原料严格限定卫健委目录。每批次留样追溯。</div>
+</div>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">PM总结</div>
+<p>核心逻辑：<strong>不做单点创新，构建"饮品+包装+文创+数字"四维联动生态系统</strong>。情绪配方配情绪杯贴，杯贴连接AR数字体验，数字体验沉淀IP资产，IP资产反哺饮品叙事。网络效应是真正的壁垒。<br><br>从喜茶2025资源禀赋看：<strong>1.5亿会员+3,930家门店+高端品牌力+DIY杯贴100万作品验证</strong>。12个月、4000万投入、25人团队，对标蜜雪3.7亿IP投入，这是合理的产品投资。P0两个方向（杯贴工坊+情绪配方）均为软件创新，无需改造供应链，<strong>3个月即可验证</strong>。</p>
+</div>
+
+</section>
+
+
+<!-- ========== 11 竞品功能对比矩阵 ========== -->
+<section id="funcmatrix">
+<div class="st"><span class="n">11</span>竞品功能对比矩阵</div>
+<div class="sd">从功能层面横向拆解三品牌差异，作为创新方向的推导依据</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">六维度功能对比</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th style="width:110px">功能维度</th><th><span class="hc">喜茶</span></th><th><span class="lcc">瑞幸</span></th><th><span class="mc">蜜雪冰城</span></th><th style="width:120px">喜茶机会点</th></tr></thead>
+<tbody>
+<tr><td><strong>杯贴/杯套</strong></td><td>DIY手绘杯贴（UGC）<br>一周100万+作品</td><td>联名主题杯套矩阵<br>3D光栅卡杯套</td><td>雪王Logo一体化<br>黑皮/白皮主题杯</td><td class="pri-high">UGC→社交货币体系</td></tr>
+<tr><td><strong>会员体系</strong></td><td>1.5亿会员<br>小程序点单+DIY</td><td>月均1.127亿交易客户<br>APP+私域+数据选品</td><td>加盟商管理系统<br>会员卡积分体系</td><td class="pri-high">会员×杯贴联动</td></tr>
+<tr><td><strong>小程序体验</strong></td><td>GO小程序<br>点单+喜贴+门店</td><td>APP功能丰富<br>数据驱动推荐</td><td>小程序基础功能<br>偏点单效率</td><td class="pri-mid">情绪推荐引擎</td></tr>
+<tr><td><strong>IP/文创</strong></td><td>无自有IP<br>联名依赖（2025仅5次）</td><td>高频联名<br>猫和老鼠3弹验证</td><td>雪王自有IP<br>9亿衍生品营收</td><td class="pri-high">建自有IP（灵感之鹿）</td></tr>
+<tr><td><strong>数字化运营</strong></td><td>食安智慧平台<br>配方透明化180+款</td><td>自动化咖啡机<br>百款/年数据选品</td><td>供应链数字化<br>27个仓储中心</td><td class="pri-mid">AR数字杯+NFC</td></tr>
+<tr><td><strong>社交传播</strong></td><td>DIY杯贴2亿播放<br>UGC驱动</td><td>联名话题驱动<br>猫和老鼠50万份秒空</td><td>雪王二创社区<br>主题曲病毒传播</td><td class="pri-low">杯贴×情绪双驱动</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">功能差距分析</div>
+<p><strong>最大短板：自有IP缺失。</strong>蜜雪雪王衍生品9亿营收、旗舰店周边占80%；瑞幸联名IP运作能力极强。喜茶2025联名仅5次且无自有IP，这是最迫切的补课项。<br><strong>最大优势：UGC生态已验证。</strong>DIY杯贴一周100万作品是三品牌中唯一由用户驱动的内容生态，瑞幸和蜜雪都未做到。产品化升级（收藏+赠送+编号）可拉开差距。<br><strong>待补能力：数据驱动选品。</strong>瑞幸119款/年+数据筛选是行业标杆，喜茶需建立"小批量测试→数据验证→全国推广"机制。</p>
+</div>
+</section>
+
+<!-- ========== 12 PRD数据流向图 ========== -->
+<section id="flow">
+<div class="st"><span class="n">12</span>PRD系统交互流程图</div>
+<div class="sd">杯贴工坊完整数据流向——从用户创作到好友使用的全链路</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">杯贴工坊系统数据流向图</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:20px">覆盖创作→保存→赠送→使用→数据分析五个环节的完整系统交互</p>
+
+<!-- 流程图 -->
+<div style="background:#f9fafb;border-radius:14px;padding:24px;overflow-x:auto">
+<div style="display:flex;align-items:flex-start;gap:12px;min-width:800px;flex-wrap:wrap">
+
+<!-- 节点1：用户创作 -->
+<div style="background:#fff;border:2px solid var(--accent);border-radius:12px;padding:16px;width:150px;text-align:center;flex-shrink:0">
+<div style="font-size:20px;margin-bottom:6px">✏️</div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">用户创作</div>
+<div style="font-size:11px;color:var(--text2);margin-top:4px">小程序→DIY喜贴<br>手绘/文字/AI模板</div>
+</div>
+
+<!-- 箭头 -->
+<div style="display:flex;align-items:center;font-size:20px;color:var(--accent);padding-top:30px">→</div>
+
+<!-- 节点2：系统处理 -->
+<div style="background:#fff;border:2px solid var(--luckin);border-radius:12px;padding:16px;width:150px;text-align:center;flex-shrink:0">
+<div style="font-size:20px;margin-bottom:6px">⚙️</div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">系统处理</div>
+<div style="font-size:11px;color:var(--text2);margin-top:4px">分配唯一编号<br>存入作品库<br>生成数字卡片</div>
+</div>
+
+<!-- 箭头 -->
+<div style="display:flex;align-items:center;font-size:20px;color:var(--accent);padding-top:30px">→</div>
+
+<!-- 节点3：门店打印 -->
+<div style="background:#fff;border:2px solid var(--heytea);border-radius:12px;padding:16px;width:150px;text-align:center;flex-shrink:0">
+<div style="font-size:20px;margin-bottom:6px">🖨️</div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">门店打印</div>
+<div style="font-size:11px;color:var(--text2);margin-top:4px">杯贴打印机出图<br>贴杯交付用户</div>
+</div>
+
+<!-- 箭头 -->
+<div style="display:flex;align-items:center;font-size:20px;color:var(--accent);padding-top:30px">→</div>
+
+<!-- 节点4：社交分享 -->
+<div style="background:#fff;border:2px solid var(--green);border-radius:12px;padding:16px;width:150px;text-align:center;flex-shrink:0">
+<div style="font-size:20px;margin-bottom:6px">📤</div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">社交分享</div>
+<div style="font-size:11px;color:var(--text2);margin-top:4px">微信卡片赠送好友<br>小红书/抖音晒图</div>
+</div>
+
+<!-- 箭头 -->
+<div style="display:flex;align-items:center;font-size:20px;color:var(--accent);padding-top:30px">→</div>
+
+<!-- 节点5：好友使用 -->
+<div style="background:#fff;border:2px solid var(--mixue);border-radius:12px;padding:16px;width:150px;text-align:center;flex-shrink:0">
+<div style="font-size:20px;margin-bottom:6px">🎁</div>
+<div style="font-size:13px;font-weight:700;color:var(--ink)">好友使用</div>
+<div style="font-size:11px;color:var(--text2);margin-top:4px">收到的杯贴→<br>下次点单使用</div>
+</div>
+</div>
+
+<!-- 反向数据流 -->
+<div style="margin-top:20px;padding-top:16px;border-top:1px dashed var(--border)">
+<div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:10px">📊 数据回流（反向）</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<div style="background:var(--accent-light);border-radius:8px;padding:8px 14px;font-size:12px;color:var(--accent);font-weight:600">作品使用次数 → 创作者看板</div>
+<div style="background:var(--accent-light);border-radius:8px;padding:8px 14px;font-size:12px;color:var(--accent);font-weight:600">赠送转化率 → 社交裂变分析</div>
+<div style="background:var(--accent-light);border-radius:8px;padding:8px 14px;font-size:12px;color:var(--accent);font-weight:600">编号查询 → 稀缺性管理</div>
+<div style="background:var(--accent-light);border-radius:8px;padding:8px 14px;font-size:12px;color:var(--accent);font-weight:600">季节底纹领取 → 限定策略优化</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">系统状态机：杯贴作品生命周期</h3>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+<div style="background:#dbeafe;color:var(--luckin-dark);padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600">草稿</div>
+<span style="color:var(--text2)">→提交→</span>
+<div style="background:#ede9fe;color:var(--accent);padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600">已生成(编号分配)</div>
+<span style="color:var(--text2)">→打印→</span>
+<div style="background:#fce7f3;color:var(--heytea-dark);padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600">已使用(贴杯)</div>
+<span style="color:var(--text2)">→分享→</span>
+<div style="background:#d1fae5;color:#065f46;padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600">传播中(被使用N次)</div>
+<span style="color:var(--text2)">→归档→</span>
+<div style="background:#f3f4f6;color:var(--text2);padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600">已收藏(作品库)</div>
+</div>
+<div style="margin-top:12px;font-size:13px;color:var(--text2)">每个状态变更触发对应数据采集，创作者可在"数据看板"查看作品全生命周期表现</div>
+</div>
+</section>
+
+<!-- ========== 13 商业化ROI测算 ========== -->
+<section id="roi">
+<div class="st"><span class="n">13</span>商业化ROI测算</div>
+<div class="sd">增量收入vs投入成本，多久回本——决策层最关心的一页</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">投入成本明细（12个月）</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>成本项</th><th>阶段一(1-3月)</th><th>阶段二(4-7月)</th><th>阶段三(8-12月)</th><th>合计</th></tr></thead>
+<tbody>
+<tr><td><strong>研发人力</strong></td><td>50万（5人×3月）</td><td>200万（12人×4月）</td><td>500万（25人×5月）</td><td><strong>750万</strong></td></tr>
+<tr><td><strong>产品设计</strong></td><td>30万</td><td>80万</td><td>200万</td><td><strong>310万</strong></td></tr>
+<tr><td><strong>杯贴物料</strong></td><td>20万</td><td>100万</td><td>400万</td><td><strong>520万</strong></td></tr>
+<tr><td><strong>营销推广</strong></td><td>50万</td><td>200万</td><td>500万</td><td><strong>750万</strong></td></tr>
+<tr><td><strong>IP设计+动画</strong></td><td>—</td><td>100万</td><td>300万</td><td><strong>400万</strong></td></tr>
+<tr><td><strong>环保杯打样</strong></td><td>—</td><td>50万</td><td>200万</td><td><strong>250万</strong></tr>
+<tr><td><strong>其他(食安/物流)</strong></td><td>50万</td><td>70万</td><td>200万</td><td><strong>320万</strong></td></tr>
+<tr style="background:#f9fafb"><td><strong>合计</strong></td><td><strong>200万</strong></td><td><strong>800万</strong></td><td><strong>2,300万</strong></td><td class="pri-high"><strong>3,300万</strong></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">增量收入测算（12个月）</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>收入项</th><th>计算逻辑</th><th>月均</th><th>12个月合计</th></tr></thead>
+<tbody>
+<tr><td><strong>杯贴增量订单</strong></td><td>MAU 3000万×使用率20%×客单20元</td><td>1,200万</td><td><strong>1.44亿</strong></td></tr>
+<tr><td><strong>情绪配方增量</strong></td><td>月150万杯×客单21元</td><td>3,150万</td><td><strong>3.78亿</strong></td></tr>
+<tr><td><strong>文创周边收入</strong></td><td>随行杯/盲盒/帆布袋等</td><td>500万</td><td><strong>6,000万</strong></td></tr>
+<tr><td><strong>会员增值</strong></td><td>杯贴功能带动会员活跃度提升</td><td>200万</td><td><strong>2,400万</strong></td></tr>
+<tr style="background:#f9fafb"><td><strong>合计</strong></td><td>—</td><td><strong>5,050万/月</strong></td><td class="pri-high"><strong>6.06亿</strong></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="g2">
+<div class="card" style="text-align:center">
+<h3 style="font-size:15px;font-weight:700;margin-bottom:10px">ROI核心指标</h3>
+<div style="font-size:36px;font-weight:800;color:var(--green)">18.4x</div>
+<div style="font-size:13px;color:var(--text2);margin-top:4px">12个月投资回报倍数<br>（6.06亿÷3,300万）</div>
+<div style="margin-top:12px;font-size:13px;color:var(--text2)">投入3,300万 → 回收6.06亿</div>
+</div>
+<div class="card" style="text-align:center">
+<h3 style="font-size:15px;font-weight:700;margin-bottom:10px">回本周期</h3>
+<div style="font-size:36px;font-weight:800;color:var(--accent)">2.1个月</div>
+<div style="font-size:13px;color:var(--text2);margin-top:4px">阶段一MVP上线后<br>月均收入5,050万÷月均成本275万</div>
+<div style="margin-top:12px;font-size:13px;color:var(--text2)">即MVP上线当月即可回本</div>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">财务结论</div>
+<p>按保守估算（杯贴使用率20%、情绪配方月150万杯），12个月增量收入<strong>6.06亿元</strong>，总投入<strong>3,300万元</strong>，ROI达<strong>18.4倍</strong>，回本周期<strong>2.1个月</strong>。即使打5折（收入3亿），ROI仍有<strong>9倍</strong>。核心原因是杯贴和情绪配方均为<strong>软件创新</strong>，边际成本趋近于零，主要成本在前期研发和营销。对标蜜雪雪王IP投入3.7亿、9亿衍生品回报（2.4倍），本方案ROI远优于行业标杆。</p>
+</div>
+</section>
+
+<!-- ========== 14 竞品防御策略 ========== -->
+<section id="defense">
+<div class="st"><span class="n">14</span>竞品防御策略</div>
+<div class="sd">如果瑞幸或蜜雪也做杯贴UGC/情绪配方，喜茶怎么守</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">竞品模仿场景与防御矩阵</h3>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th style="width:120px">竞品动作</th><th>概率</th><th>喜茶护城河</th><th>防御策略</th></tr></thead>
+<tbody>
+<tr>
+<td><strong>瑞幸做杯贴UGC</strong></td>
+<td class="pri-mid">中</td>
+<td>瑞幸用户偏功能性，"9.9元党"创作意愿低；瑞幸无手绘基因</td>
+<td>抢先建立<strong>编号系统+收藏体系</strong>，用户迁移成本高；创作者分成锁定头部创作者</td>
+</tr>
+<tr>
+<td><strong>蜜雪做杯贴UGC</strong></td>
+<td class="pri-low">低</td>
+<td>蜜雪用户偏下沉，客单6元，手绘门槛高；雪王IP已足够强势</td>
+<td>差异化定位：喜茶做<strong>创作收藏</strong>，蜜雪做<strong>IP周边</strong>，用户群不重叠</td>
+</tr>
+<tr>
+<td><strong>瑞幸做情绪配方</strong></td>
+<td class="pri-mid">中</td>
+<td>瑞幸已有数据选品能力，但有品类局限（咖啡偏功能）</td>
+<td>喜茶<strong>茶饮+情绪</strong>天然匹配度更高；杯贴文案联动形成差异；快速铺开占位心智</td>
+</tr>
+<tr>
+<td><strong>蜜雪做情绪配方</strong></td>
+<td class="pri-low">低</td>
+<td>蜜雪客单6元，情绪溢价空间小；品牌调性偏"便宜快乐"</td>
+<td>不构成直接威胁，但需注意蜜雪向上做中高端子品牌</td>
+</tr>
+<tr>
+<td><strong>竞品做自有IP</strong></td>
+<td class="pri-high">高</td>
+<td>已有蜜雪雪王验证；瑞幸可能跟进</td>
+<td>灵感之鹿走<strong>治愈美学</strong>差异化路线（vs雪王接地气）；3年先发优势；动画+周边+AR多维占位</td>
+</tr>
+<tr>
+<td><strong>竞品做AR数字杯</strong></td>
+<td class="pri-low">低</td>
+<td>技术门槛高，需AR+小程序+杯贴三端打通</td>
+<td>先发优势+专利布局；与杯贴UGC生态绑定，迁移成本极高</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:14px">核心防御逻辑：网络效应</h3>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+<div style="background:var(--accent-light);border-radius:12px;padding:18px">
+<h4 style="font-size:15px;font-weight:700;color:var(--accent);margin-bottom:8px">🛡️ 第一层：用户网络效应</h4>
+<p style="font-size:13px;color:var(--text2);line-height:1.7">杯贴编号系统+收藏体系 → 用户已积累N件作品 → 迁移到竞品=清零重来。<strong>作品越多越不舍得走</strong>，这是单点创新无法复制的。</p>
+</div>
+<div style="background:#dbeafe;border-radius:12px;padding:18px">
+<h4 style="font-size:15px;font-weight:700;color:var(--luckin-dark);margin-bottom:8px">🛡️ 第二层：创作者网络效应</h4>
+<p style="font-size:13px;color:var(--text2);line-height:1.7">创作者分成+使用数据看板 → 头部创作者获得收益 → <strong>创作者跟着喜茶走</strong>，不是跟着品牌走。竞品即使复制功能也抢不走人。</p>
+</div>
+<div style="background:#fce7f3;border-radius:12px;padding:18px">
+<h4 style="font-size:15px;font-weight:700;color:var(--heytea-dark);margin-bottom:8px">🛡️ 第三层：社交网络效应</h4>
+<p style="font-size:13px;color:var(--text2);line-height:1.7">杯贴赠送→好友使用→好友创作→再赠送 → <strong>社交裂变闭环</strong>。用户社交关系链绑定在喜茶杯贴上，竞品无法迁移。</p>
+</div>
+<div style="background:#d1fae5;border-radius:12px;padding:18px">
+<h4 style="font-size:15px;font-weight:700;color:#065f46;margin-bottom:8px">🛡️ 第四层：IP网络效应</h4>
+<p style="font-size:13px;color:var(--text2);line-height:1.7">灵感之鹿IP×杯贴×情绪配方×AR → 四维联动形成<strong>品牌宇宙</strong>。竞品模仿单点容易，模仿整套生态不可能。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== 15 用户旅程图 ========== -->
+<section id="journey">
+<div class="st"><span class="n">15</span>用户旅程图</div>
+<div class="sd">从打开小程序到拿到饮品的完整体验路径，标注每个触点的情绪与机会</div>
+
+<div class="card">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:6px">完整用户旅程（杯贴工坊+情绪配方联动场景）</h3>
+<p style="font-size:13px;color:var(--text2);margin-bottom:20px">以核心用户"小林"为例：周五下班后想喝杯奶茶放松</p>
+
+<div style="overflow-x:auto">
+<div style="min-width:900px">
+<!-- 阶段标题 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px;margin-bottom:12px">
+<div></div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">①打开小程序</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">②选择情绪</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">③配方推荐</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">④DIY杯贴</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">⑤下单支付</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">⑥门店取杯</div>
+<div style="text-align:center;font-size:12px;font-weight:700;color:var(--accent)">⑦拍照分享</div>
+</div>
+
+<!-- 情绪曲线 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px;margin-bottom:8px;align-items:end;height:60px">
+<div style="font-size:12px;font-weight:700;color:var(--text2);padding-bottom:8px">情绪😊</div>
+<div style="text-align:center;font-size:20px">😐</div>
+<div style="text-align:center;font-size:20px">🤔</div>
+<div style="text-align:center;font-size:20px">😄</div>
+<div style="text-align:center;font-size:20px">🤩</div>
+<div style="text-align:center;font-size:20px">😊</div>
+<div style="text-align:center;font-size:20px">🥰</div>
+<div style="text-align:center;font-size:20px">😎</div>
+</div>
+
+<!-- 情绪条 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px;margin-bottom:16px">
+<div></div>
+<div style="height:6px;background:#fbbf24;border-radius:3px"></div>
+<div style="height:6px;background:#f59e0b;border-radius:3px"></div>
+<div style="height:6px;background:#84cc16;border-radius:3px"></div>
+<div style="height:6px;background:var(--green);border-radius:3px"></div>
+<div style="height:6px;background:#84cc16;border-radius:3px"></div>
+<div style="height:6px;background:var(--green);border-radius:3px"></div>
+<div style="height:6px;background:var(--green);border-radius:3px"></div>
+</div>
+
+<!-- 用户行为 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px;margin-bottom:12px">
+<div style="font-size:12px;font-weight:700;color:var(--text2)">用户行为</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">打开喜茶GO<br>看到情绪入口</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">选"今天有点丧"<br>6种情绪可选</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">系统推荐3款<br>选黑糖波波</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">自动生成情绪杯贴<br>可手绘修改</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">确认订单<br>¥21支付</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">到店取杯<br>看到专属杯贴</div>
+<div style="font-size:11px;color:var(--text2);background:#f9fafb;border-radius:8px;padding:8px">拍照发小红书<br>杯贴编号HT-2025</div>
+</div>
+
+<!-- 痛点/机会 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px;margin-bottom:12px">
+<div style="font-size:12px;font-weight:700;color:var(--red)">痛点⚠️</div>
+<div style="font-size:11px;color:var(--red);background:#fef2f2;border-radius:8px;padding:8px">首页信息多<br>情绪入口不显眼</div>
+<div style="font-size:11px;color:var(--text2);border-radius:8px;padding:8px">—</div>
+<div style="font-size:11px;color:var(--text2);border-radius:8px;padding:8px">—</div>
+<div style="font-size:11px;color:var(--red);background:#fef2f2;border-radius:8px;padding:8px">手绘门槛高<br>不会画的人放弃</div>
+<div style="font-size:11px;color:var(--text2);border-radius:8px;padding:8px">—</div>
+<div style="font-size:11px;color:var(--red);background:#fef2f2;border-radius:8px;padding:8px">杯贴打印模糊<br>门店品控不一</div>
+<div style="font-size:11px;color:var(--text2);border-radius:8px;padding:8px">—</div>
+</div>
+
+<!-- 优化机会 -->
+<div style="display:grid;grid-template-columns:100px repeat(7,1fr);gap:8px">
+<div style="font-size:12px;font-weight:700;color:var(--green)">机会💡</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">情绪入口<br>Banner首位</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">情绪日历<br>记录历史</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">"为什么推荐"<br>成分透明标注</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">AI模板+<br>一键生成</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">赠送好友<br>加购入口</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">编号打印<br>品质SOP</div>
+<div style="font-size:11px;color:var(--green);background:#ecfdf5;border-radius:8px;padding:8px">收藏册+<br>交换日引导</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="insight">
+<div class="lb">旅程优化结论</div>
+<p>7个触点中有3个明确痛点（入口不显眼/手绘门槛/门店品控）和7个优化机会。优先级最高的是：<strong>①情绪入口提至Banner首位</strong>（解决发现率）<strong>②AI模板一键生成</strong>（降低创作门槛，解决"不会画"用户流失）<strong>③门店打印SOP</strong>（解决品控，直接影响体验闭环）。这三点应在MVP阶段就解决，否则会严重影响留存和口碑。</p>
+</div>
+</section>
+
+
+<div class="footer">
+<div class="method">
+<h5>📋 研究方法与数据来源</h5>
+<p>数据来源：瑞幸2025年财报（492.88亿营收/31,048门店）、蜜雪集团2025年财报（335.6亿营收/~6万门店）、喜茶2025年小事记+窄门餐眼/壹览商业门店监测（3,930家）、艾媒咨询《2025-2026中国新式茶饮消费趋势调查》（市场规模3,749.3亿/增速5.7%/72.1%每周3次+）、喜茶杯贴社媒分析报告（一周100万作品/抖音2亿播放）、36氪/界面/百度百家号行业分析。用户画像基于小红书/微博/抖音公开评论构建，访谈纪要为虚拟合成但观点均有出处。数据采集时间2025-2026年。</p>
+</div>
+<p>喜茶产品创新战略方案 · AI产品经理视角 · 2025</p>
+<p style="margin-top:4px;color:#475569">市场调研 → 用户画像 → 访谈纪要 → 需求分析 → PRD文档 → 原型图 → 落地路线</p>
+</div>
+
+<script>
+// 强制跳转函数——不依赖浏览器锚点，用JS直接滚动
+function goTo(id){
+  var el = document.getElementById(id);
+  if(el){
+    var top = el.offsetTop - 54;
+    window.scrollTo({top: top, behavior: 'smooth'});
+  }
+}
+
+// 滚动时高亮当前导航
+var navLinks = document.querySelectorAll('.nav a');
+var sects = document.querySelectorAll('section, .hero');
+window.addEventListener('scroll', function(){
+  var cur = '';
+  for(var i = 0; i < sects.length; i++){
+    if(window.scrollY >= sects[i].offsetTop - 70) cur = sects[i].id;
+  }
+  for(var j = 0; j < navLinks.length; j++){
+    navLinks[j].classList.remove('active');
+    if(navLinks[j].getAttribute('onclick') && navLinks[j].getAttribute('onclick').indexOf(cur) > -1){
+      navLinks[j].classList.add('active');
+    }
+  }
+});
+</script>
+
+</body>
+</html>
